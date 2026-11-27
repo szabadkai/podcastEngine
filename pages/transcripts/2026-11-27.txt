@@ -1,0 +1,303 @@
+Layer Lines Weekly — SPEE3D: Cold Spray, Fast Metal, and the 50-Factory Question
+Episode 32 · 2026-11-27
+
+Alex: Welcome to Layer Lines Weekly. This week we're profiling SPEE3D, the Australian cold-spray metal printing company. The short version: SPEE3D is trying to turn metal additive manufacturing from a machine you buy into capacity you can put somewhere awkward, like a ship, a forward base, or a regional town far from a foundry, and then make real metal parts close to where they're needed.
+
+Jordan: I'd lean on the word 'trying.' It's still a sharp pitch. Most metal AM marketing argues about surface finish, density, and layer thickness. SPEE3D's argument is about time and place. That's a different conversation, and it's why the company gets talked about in defense circles more than in dental labs.
+
+Alex: We'll start with where it came from: two co-founders, a process bet, and some very loud early demos. Then the two printers that explain the company, the XSPEE3D and the enormous TitanSPEE3D. After that comes a CEO change this fall, a rocket engine side quest, and the big future question. That's a planned 50-factory network across Asia-Pacific that, as of this month, has one site running.
+
+Jordan: Fifty is a target. One is a fact. A lot of this episode lives in the gap between those two numbers.
+
+Alex: So, the beginning. According to the company's About page and a customer story on the Australian government's business.gov.au site, SPEE3D was co-founded by Byron Kennedy and Steven Camilleri. The founding year depends on which company document you pick up. The About page says 2014, and the 2026 press kit says 2015, so call it the mid-2010s.
+
+Jordan: The bet that set them apart was the process. When most people hear 'metal 3D printing,' they picture laser powder bed fusion, or LPBF. You spread a thin layer of metal powder, melt a slice of it with a laser, lower the platform, and repeat that thousands of times in a sealed, inert chamber. Cold spray doesn't melt anything. In broad strokes, you accelerate metal powder in a very fast gas stream, and the particles bond because they hit the surface so hard.
+
+Jordan: Practically, that changes your mental model of the machine. There's no melt pool to tune, no laser optics to keep clean, and no powder bed to sieve between builds. You're building a part by aiming a jet at it. It's closer to a very aggressive spray-painting robot than to a laser printer. That's why speed is the headline, and it's also why trade-offs like finishing look different.
+
+Alex: What I find telling about the early years is how SPEE3D built credibility. There was no splashy product launch aimed at everyone. Instead it was a run of high-visibility applications. 3D Print magazine covered a 2020 Australian Army project described as pushing metal 3D printing to extremes. That same year, Metal Additive Manufacturing reported on ACTIVAT3D, a copper surface the company said killed SARS-CoV-2 on contact.
+
+Jordan: That one gets an asterisk. The antiviral result appears to rest on company-supplied data, and no independent lab validation or peer-reviewed test method has been made public. In 2020, every company in every industry had an antimicrobial something. Copper as a material story is reasonable. The specific kill claim is still the company's claim.
+
+Alex: Then in 2022 came the Formula 1 Australian Grand Prix, with headlines about SPEE3D showing off the 'world's fastest' metal 3D printing technology.
+
+Jordan: That's a superlative with no benchmark attached. Fastest at what? Deposition rate in which material, against which competing machine, measured how? There's no published test method behind it. I don't mind the showmanship at a racetrack. I'd just keep it out of a procurement memo.
+
+Alex: I'll defend the instinct, though. If your whole selling point is speed, a Grand Prix is the right stage. The same year, SPEE3D announced in a Business Wire release, so the company's own announcement, that it had partnered with Nupress to bring cold spray to Australian manufacturers. Army, public health, motorsport, local industry. That's a company chasing whoever needs metal parts quickly, not whoever needs the finest detail.
+
+Jordan: No argument on the pattern. The early proof points are demos and partnerships rather than named production volumes. That's normal for a young hardware company. It also means the early story rested more on visibility than on disclosed orders, which is worth keeping in mind later.
+
+Alex: By 2021, All3DP was also publishing a general overview of cold-spray metal 3D printing technology and printers. That sounds minor, but it's a marker. When a trade outlet decides your process category needs an explainer, you've moved from curiosity to something buyers are expected to understand.
+
+Alex: Which brings us to what they actually sell. Two machines explain this company. The first is the XSPEE3D, launched in 2022. 3D Printing Industry covered the launch with technical specs and pricing, and I'll give them a point for that, because published pricing is not a given in metal AM.
+
+Jordan: SPEE3D's own product page and spec sheet list a maximum build size of 0.9 meters in diameter by 0.7 meters tall and a maximum part weight of 40 kilograms. Deposition rates are 'up to 100 grams per minute, depending on material.' That last clause carries a lot of weight, and to their credit, the spec sheet spells out how much.
+
+Alex: Break it down for me, because 'up to' is my least favorite phrase on any spec sheet.
+
+Jordan: Here it is by material, from their sheet. Copper runs at 100 grams a minute and aluminum bronze at 93. Aluminum 6061 is 18.5, and 316L stainless is 17.5. So the headline is a copper number. If your part is stainless, you're running at under a fifth of it. That's not a gotcha, since it's printed right there. It just means you plan jobs around the material you're spraying, not the number on the banner.
+
+Alex: The list itself also tells you who the machine is for. Copper, aluminum bronze, aluminum, stainless. That reads like a workhorse metals menu for housings, fittings, brackets, and the unglamorous stuff that breaks. It isn't a showcase of exotic alloys. For FDM folks, think of the jump from PLA to a glass-filled nylon, with the same printer but very different settings and speeds. Here there's just a lot more money on the line.
+
+Jordan: And 40 kilograms in an envelope almost a meter across is a real part, not a tabletop showpiece. Picture a chunky housing or a flange where the alternative is waiting on a casting or a machined billet to show up.
+
+Alex: Then in 2024 came the TitanSPEE3D, covered by VoxelMatters and All3DP, and the scale jumps. According to SPEE3D's product page, the build volume is 2.4 meters in diameter by a meter tall, and the maximum part weight is two thousand kilograms. The machine's footprint is 4.3 by 4.3 meters.
+
+Alex: That's two tonnes per part. TCT Magazine framed it as SPEE3D pushing into giant metal parts, and the specs back that framing up. This is not a machine you squeeze into a corner of the shop. You plan a building around it.
+
+Jordan: I have two caveats, and neither is about whether it exists. It launched, and it's a real product. First, the published Titan specs are all about size and weight. There's no published deposition rate the way there is for the XSPEE3D. Build volume tells you how big. Rate tells you how long. On a two-tonne part, how long is the entire business case.
+
+Jordan: Second, some coverage files Titan under LFAM, which stands for large-format additive manufacturing. That label usually means big polymer extrusion machines. Cold spray is a different physical process with different accuracy and finishing behavior. Borrowing the term works fine in a headline. Just don't assume the workflow or the economics carry over from the plastic world.
+
+Alex: It's also a 2024 machine, so it simply hasn't had time to build a long track record. My read of the arc, and that's my read, not a company statement, is that the line moves from a field-friendly machine toward heavy industrial capacity. XSPEE3D is about getting metal parts made somewhere inconvenient. Titan is about parts that are too big to move around easily in the first place.
+
+Jordan: I'll sign on to that, with one addition. Both machines are solving the same underlying problem, which is the metal part you can't get in time. The buyer's question differs, though. An XSPEE3D buyer is thinking about where. A Titan buyer is thinking about size, and probably about leaning less on a long casting supply chain.
+
+Alex: Which leads to who's steering. Byron Kennedy co-founded SPEE3D and, according to the company's own announcement, served as CEO from the founding until October 2026. Then Bryan O'Connor was appointed Global CEO, a move covered by Metal Additive Manufacturing, 3DPrint.com, and Australian Defence Magazine.
+
+Jordan: The dating is a little untidy. Trade coverage puts the announcement in September, and the company says Kennedy was CEO until October. Late 2026 is the honest answer. That's a paperwork wrinkle, not a story.
+
+Alex: The more interesting part is where Kennedy went. The company says he relocated to the United States as US President and Co-Founder, focused on U.S. growth, while O'Connor leads the business worldwide. 3DPrint.com framed the whole appointment as supporting an expanded U.S. focus.
+
+Jordan: So the founder moves sideways and physically closer to the market the company says it's prioritizing, and a new person takes the global seat. That's a coherent structure on paper. What it isn't, yet, is a disclosed strategy. There are no public targets and no headcount plan. Nothing says what 'expanded U.S. focus' means in contracts or revenue.
+
+Alex: I'm not going to invent personalities to fill that space. What's public about SPEE3D's leadership is titles and structure, not motives. The company hasn't said what prompted the change beyond its own framing. What I will say is that a founder taking a new role inside the company reads very differently from, say, BICO's founder exit.
+
+Jordan: It's a very different signal. A co-founder relocating to lead your growth market suggests continuity, at least on the surface. Nobody outside the building can tell from what's been published whether it also reflects a deeper rethink of how the company is run.
+
+Alex: So what is SPEE3D genuinely good at? The company's story is a three-legged stool made of the cold-spray process, materials, and software. Let's test each leg.
+
+Jordan: The process leg is the strongest. For this use case, cold spray offers fast deposition in the right materials. It also offers a machine concept that doesn't depend on a sealed powder bed and laser optics. That's what makes 'print metal on a ship' a sentence anyone takes seriously. You'll still machine the part afterward, because with any near-net-shape process you plan for finishing. But you start from a lump of the right metal in roughly the right shape.
+
+Alex: The patent leg is where the company's framing and the outside record pull apart.
+
+Jordan: They do. A 2022 Business Wire release describes the technology as patented, and the 2026 press kit claims over 20 patents. But PitchBook's company profile lists five Australian and WIPO patent documents, and all five are marked inactive. That doesn't settle the question by itself. It does mean I wouldn't describe SPEE3D as sitting behind an enforceable patent wall until granted patent numbers and jurisdictions are out in the open.
+
+Alex: That might not be where the defensibility lives anyway. For a customer, the valuable part is probably the process knowledge. That means knowing which powders spray well, which parameters work, and how you get a part someone will sign off on.
+
+Jordan: Same instinct here. When I was running production machines, the expensive thing was never the hardware. It was the recipe: the parameter set, the powder lot history, the inspection plan, the paper trail. If SPEE3D owns that for its materials, it's sticky whether or not a patent office agrees.
+
+Alex: The software leg is a partnership. Autodesk says it integrated SPEE3D's metal AM simulator with Fusion 360. A partner is announcing it, so it's an interested source, and the scope isn't spelled out. But putting your simulator inside a design tool engineers already live in is a smart way to cut friction.
+
+Jordan: That's especially true for a spray process. What you can build depends on how the nozzle and the part move relative to each other. A tool that tells you whether a geometry is reachable before you burn powder is worth a lot. The public descriptions don't say how good this particular simulator is.
+
+Alex: So here's the scorecard. The process is strong. The materials knowledge is probably real, though the splashiest materials claim, the antiviral copper, still rests on company data. Software looks promising on paper. Patents are unresolved. That's a moat built more on know-how than on legal walls.
+
+Alex: That matters a lot for who buys it. In public coverage, the customers cluster hard around defense, maritime, and Australian industry. The biggest independent proof point this year was RIMPAC 2026, where CAMRE and SPEE3D produced what coverage called mission-critical parts at sea. Asia Pacific Defence Reporter, 3D Printing Industry, and Marine News Magazine all corroborate that.
+
+Jordan: Printing metal parts aboard a ship during a major naval exercise is a meaningful thing to have done, and I'm not going to talk that down. What hasn't been published is which parts, how many, and whether any of them were qualified for real service.
+
+Jordan: A quick word on qualification, because in defense it decides everything. Printing a part is step one. Qualification means showing with documented testing that a part made this way, on this machine, from this powder, meets the requirement every single time. Without that, a printed part is a demo or an emergency stopgap. With it, you have a supply chain.
+
+Alex: Then there's the U.S. Army story. 3D Printing Industry reported that SPEE3D's work cut forward logistics from six weeks to ten hours.
+
+Jordan: That's a wonderful number, and that's what worries me. The coverage doesn't name an exercise, a contract, or a test method. Six weeks compared to what baseline? Is ten hours measured from a file to a finished part, or from a request to a part in a soldier's hands? Until someone spells that out, it's a performance claim, not a measured result.
+
+Alex: I'd still repeat it, carefully, because it tells you the metric SPEE3D wants to be judged on. That isn't tolerance or density. It's time to part.
+
+Alex: There are a few more data points. Australian Defence Magazine reported in December 2024 that SPEE3D sold a printer to Austal USA, without giving the model, the value, or the application. Asia Pacific Defence Reporter covered a project aimed at speeding production of a critical naval system, but it didn't name the system or spell out SPEE3D's role. There's also a Northern Territory case study on local industrial adoption.
+
+Jordan: Case studies are the genre where everyone's thrilled and nobody gives you quantities. The same goes for the Nupress partnership, which was company-announced with no independently reported outcomes. What you've got is a pattern of announcements. You don't have a revenue split or an installed-base count, meaning how many machines are actually out there working.
+
+Alex: But a pattern is still information. VoxelMatters independently listed SPEE3D among six companies enabling battlefield deployable 3D printing. If you're a defense logistics planner, SPEE3D is in the conversation. If you're a general-purpose job shop in Ohio, I don't see much in the coverage aimed at you yet.
+
+Jordan: That's the beachhead-or-niche question. Defense and maritime make great first customers. They care about availability, they have budgets, and a broken part on a ship is an expensive problem. But demonstrations are easy to get in defense. Repeat, contracted deployments are the hard part, and that's where the public record is thinnest.
+
+Alex: There's also a channel wrinkle worth noticing. SPEE3D sells machines, and the Austal USA sale is one example. But it's also standing up its own production sites, first announcing Durham and now opening Darwin. So it's a vendor and, increasingly, a producer. That's my synthesis from the announcements, not a strategy the company has laid out in those words.
+
+Jordan: That hybrid can be powerful or awkward. It's powerful if your own sites are where you prove out parameters and qualification before handing them to customers. It's awkward if a customer starts wondering whether you're a supplier or a competitor. I don't think anyone can say which way it goes yet. It's a question to hold, not a verdict.
+
+Alex: On to the turning points, and my favorite is the strangest one: SPAC3D. According to 3D Printing Industry and Engineering.com, SPEE3D launched a project in 2021 to mass-produce 3D printed rocket engines.
+
+Jordan: The name alone earns it a spot.
+
+Alex: In September 2022 there was a successful stationary hot fire test of a prototype in Darwin. According to the company and coverage of the test, it was funded by a 1.25 million dollar Australian federal grant and a 312,000 dollar Northern Territory grant.
+
+Jordan: A hot fire test on a cold-spray engine is legitimately interesting engineering. But 'mass-produce' was the ambition, and there's no public evidence it reached production or hit further milestones. I'd file SPAC3D as a grant-funded capability showcase, not a business line. Grant-funded showcases are a normal way for young hardware companies to stretch a process. I'd just keep the ambition and the outcome in separate columns.
+
+Alex: As a showcase it probably did its job. Once your process has survived an engine test, you get to bring that up in every room you walk into.
+
+Jordan: Then the emphasis shifts from showpieces to footprint. In 2024, NH Business Review reported that SPEE3D had announced a manufacturing facility and applications center in Durham, New Hampshire. That was the announcement, and how far along the site is operationally hasn't been independently reported.
+
+Alex: And then this month. On November 9th, NodeZERO Phase One launched in Darwin. SPEE3D itself, Janes, and 3DPrint.com all confirmed it, and Australian Manufacturing covered the facility launch. It's the first site in what the company describes as a 50-factory advanced manufacturing network across Asia-Pacific.
+
+Alex: In my interpretation, not theirs, this is the turning point that changes what kind of company SPEE3D is trying to be. Selling printers is one business. Building out a regional network of production sites is a completely different one, with different capital needs and different ways to fail.
+
+Jordan: The plan is real, and Phase One is real. What's not disclosed is the money. There's no public funding figure for the facility or the network, and nothing public about what's committed for the other 49 sites. So when you hear 'fifty factories,' translate it to 'one factory and a roadmap.'
+
+Alex: To be fair, the phase language is right there in the name. They're not claiming fifty exist.
+
+Jordan: Granted, 'Phase One' is honest. It's the headline count that runs out ahead of it. Step back for a second, though. 2026 brought printing at sea during RIMPAC, a new Global CEO, and the first network site. Whatever else it is, this is the year SPEE3D's public story shifted from showpieces toward infrastructure.
+
+Alex: So, what to watch. Start with what's confirmed. Phase One in Darwin is operating. O'Connor is Global CEO, with Kennedy leading U.S. growth. Durham was announced in 2024. And 3DPrint.com reported that SPEE3D took deployable cold spray on a European tour in 2025.
+
+Jordan: A tour is a sales motion, not a deployment. But it does tell you the company doesn't see itself as only an Asia-Pacific and U.S. story.
+
+Alex: My first signal is Phase Two. Does a second NodeZERO site get announced with a location, a partner, and a date? That's the cheapest test of whether fifty is a plan or a slogan.
+
+Jordan: Mine is the Army number. If six weeks to ten hours ever gets attached to a named exercise or contract, that's a different company. If it stays a headline, it stays a headline.
+
+Alex: Also watch what O'Connor's first big announcements are about. U.S. defense deals would back up the U.S. framing. New Asia-Pacific nodes would point to the network as the priority. Either way, a new CEO's first few months tend to show where the attention is going.
+
+Alex: Third, Titan throughput. Deposition rates for the big machine might show up publicly, or a customer might describe a real two-tonne part and how long it took. When that happens, we'll learn whether giant parts are a capability or a business.
+
+Jordan: Fourth is the qualification trail after RIMPAC. Which parts were printed, who qualified them, and where were they used? That's the boring paperwork that turns a navy demo into a navy supplier.
+
+Jordan: On the risk side, there's funding. None of the funding sources for the expansion have been disclosed, whether revenue, private investment, or government programs. Distributed capacity eats capital. If the money is mostly programmatic, the network will grow at the pace of budgets, not demand.
+
+Alex: And here's the speculative one, flagged as speculation. Does distributed cold-spray capacity ever matter much outside defense? Regional industry a long way from a foundry seems like the natural candidate. The Nupress partnership and the Northern Territory case study point in that direction, but pointing isn't proving.
+
+Alex: So, landing it. SPEE3D matters because it reframes metal AM around a question the industry doesn't usually lead with: how fast can I get a usable metal part where I am right now? Cold spray is the enabling bet, and the XSPEE3D and TitanSPEE3D answer that question at wildly different scales.
+
+Jordan: Defense and maritime sustainment people should pay attention, obviously. So should anyone running a remote operation where a broken part means a long wait. The same goes for anyone teaching or learning AM. I bring cold spray into class precisely because it breaks the idea that 'metal printing' means one process.
+
+Jordan: Anyone buying on headline numbers should be careful. Read the material-specific rates. Ask for qualification data. Ask what 'patented' maps to in a real patent record.
+
+Alex: The one open question to track is whether the network gets a Phase Two with a named site and visible funding behind it. One node in Darwin is a proof of concept. A second, with money attached, starts to look like infrastructure.
+
+Jordan: Fifty is the target. One is the fact. Watch for two.
+
+Alex: That's SPEE3D. Thanks for spending some time with Layer Lines Weekly. We'll see you next week.
+
+References
+
+1. From Six Weeks to Ten Hours: SPEE3D Is Closing the U.S. Army’s Forward Logistics Gap - 3D Printing Industry — Google News: products and technology
+   https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkd1WDFjazE0TGpCUjUzRzRlZmpHeGhqQ0NnbDJsUDZCSWN1SVJVZm95QjJ3NUI2OTRuSExwQ2RnNDlSdE5Fa05WZW5ibmwtcG84TzBuQi13RDgteXdPZTZHOGZ6ZzNHZThLY19RNDBvdFFlaFhoTjN6b1FCd2R6YXBKekhJTXVVSXh3YThIZzNDR3I2X3RqbHpsUXdnREpCeHJzcGJ6ZWE1eVdLNm9yWExMLWN4c04zNlNzQXdsZXRYZkE?oc=5
+
+2. Meet the six* companies enabling deployable 3D printing in the battlefield - VoxelMatters — Google News: customers and market
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxPZk10ZkJQZ0dnY2tkVWdoRFhydHV4QnRQXzQxVFZ2UGhlajdWbDRxUzYzdU11MFoyZjdmMTlnVWhGSVhWQ2xjQmtnVGM2ZDI1MWtGWndZOGw3VEdYbmd0YkxJY25fc055M3ozTExnb0xyemhqNGxWc3FENHRjZXU2Q2dhanZFWm9ZZWNtSGV2SzV2MFIxU0RjUDJpWVNHTE9mdkR6bkUxTdIBrAFBVV95cUxOalEzS2s3ekY2N0h5TDF3eWhrVXdaaDUwWWtBVFNfN0NOMVpyQjhraDlYWEgxanRNVm1YcGljUDBfZVotbE5GSkFCYkZPNnowTVFPWEs5NWh5WVdwb1FFR1Q4ZHRuMV9RajVUaFJvRGpTRE5ZbDFQTHdwU0VncE9YMWJOUzRmZTZac3dRT3hZYlFWRzNNS3NOZDJra1c3dnYtWEtzUnRBcTlmdDZG?oc=5
+
+3. NodeZERO: SPEE3D Plans 50-Site Metal AM Network Across Asia-Pacific Region - 3DPrint.com — Google News: customers and market
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmRfaWZhNml0bG40a1gzM1p1RDgyeFFpd040V3lYMUNnV3pyOEtnM3BqdnlYZ1dTdlRLQk92aHdJTE1jNkFhT2VxR0xCRi1tbTcxY0M1Q0ZhTHVoUHc5MHQ3RGQzZmRpYjUxUFhScUQyaXVLLVMwX001Vnkyd0ktYXQtOG95MlVkc0g0QVFuWVltNzYyUEZFYlhLcHVJYmRaamxz0gGoAUFVX3lxTFB5MnIyM2ZJZTZod3ZiMjJadEZNeXRYbnp6eUFhQTh1YUtNV0I2QnkwN0JYNlZQWXFMRGF4TjE4SkEzZGV6OV9MVnpKajdXMVlGZk9VVWRhYTJ1N2dEaFAzVW5zZjFBaTJpUWxuMTV0UFRUV3RTS0YxX1NSWnBvcEpFM2tocTZsM283YTg1UmUzZUZDYmpQaHhsRFVzLWhKNVpRZnpJSnZIbQ?oc=5
+
+4. SPEE3D Launches 50-Factory Cold Spray Metal Parts Network in Australia - 3D Printing Industry — Google News: company overview
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUJrTklZRVFESDNaT2kyRHVaVnlUTkx4UnhpYnQxZWFQNGZYNXRwQUQ1YTF0dGxqOVgxSDRsWG9jQWI1UG41NFZyMHMxVnJrWVZ2UzVsaE1ZS3p2Zm5CaDBiUFBoMVdvQXNhQlhVbHJUUVh4bzFzWWhMV0E4aGFpTEhJUmk2S2ZQM3ZfcmE0Tkd6aHIwRWNaXzUybnNaQjhtV2pFQ0ZMclhKWlN2ME4tUlNPRkw?oc=5
+
+5. SPEE3D launches first phase of planned 50-factory metal AM network - Metal Additive Manufacturing magazine — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVd5LUVLNGxxOW1KRmIzYUFMVWJJLVJXZlgteExYM1M0OXRFV1Zsb1JsOElWaGFyd3lwTkIxOTR5WmEtVDVRUHVsN2lWYnV5Njd4THk5WXNDeEpJN3VRcDRvUEQ1bGh1RFV1OG1wRF9IMXFJcW1JX0NtODVCRTQyZTRlSVBTQTFrMkViWmticDFieFh1Y2w0?oc=5
+
+6. SPEE3D is turning cold-spray metal AM into deployable manufacturing infrastructure — spee3d.com
+   https://www.spee3d.com/spee3d-kicks-off-50-factory-asia-pacific-advanced-manufacturing-network/
+
+7. SPEE3D is turning cold-spray metal AM into deployable manufacturing infrastructure — janes.com
+   https://www.janes.com/defence-intelligence-insights/defence-news/industry/spee3d-plans-50-manufacturing-sites-across-asia-pacific
+
+8. SPEE3D is turning cold-spray metal AM into deployable manufacturing infrastructure — 3dprint.com
+   https://3dprint.com/336474/nodezero-spee3d-plans-50-site-metal-am-network-across-asia-pacific-region/
+
+9. SPEE3D launches new XSPEE3D metal 3D printer: technical specifications and pricing - 3D Printing Industry — Google News: history and founders
+   https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkFVelpsOGMyeDFTdnk4VjJoUkZIOFNQRzNzclo3OVNQRkhKbXBXalppWnROZW9hUlVuSnNGRjNRTzBuTkhteDltbHpqRUhNejdUYTRKQ0NSTlZNOTdIU3lCdERMQU1oV0JwejlvbmFmQUtFaC13WGN5M2kxa1hCbmNPYjE1cHlqclJmU3hXaGhwb2tzcy1VZS1HbUpqd01KcUNpMHBKM0JJc1BvVnB6N1Ezc05YTkFIUHZyYjhDRk1ESUE?oc=5
+
+10. SPEE3D introduces new TitanSPEE3D LFAM system - VoxelMatters — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWkwdW9fUnMwcl9RRkt2V0tVR1hUOFlqOXZ3eHBqZXFPOG5ZdVdqUElLZ3VERnQ0dVpxTm9EWWxOMzRGMnl6emRNekpxOElVeUlXVUl5MDlWN1FEQ1NFMlJ0M1dQZnVNV0wxR1BJN2ZlVUZodEhaU0lxRlQxMTZ0UNIBhgFBVV95cUxOaER3RnNyaDVzNzdmQ09zakRiUE92V0dPRlhxZzVVMzV2UmlNdXY4Z1o0R3RLd1p0bWtxc1AtNmtJUk5kdDQ5Q2lKNHY0VXdFWEFXMGkzVkt5cC1vd2xSSk40dDdmXzBhQ1N6dnV0SXd3T0ZRcElOQ0lTTmRsd1ZuUlduQVVqdw?oc=5
+
+11. Spee3D’s New Titan, Overcoming the Challenges of Large-Scale Metal 3D Printing - All3DP — Google News: company overview
+   https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnFjYzdsSDh6YV9sVzZtSmx6ZTI4UExiS1o2UVNlX1pGVGJJTUxYMHd1V1VNRW1BbVRfX3JUZkxlX3RNYWtlczJmNTRoNFRkS2FJOGplT3QtUkhmQjVkcTFrTUNNb3B6NDZuYzZwVGg0a1hqb01hRG1WZVBwU2xRMy1SV3cxTGpldlNFbmZBdldpOGFaTVlLWHV6SFdCc0k?oc=5
+
+12. Think big: SPEE3D’s giant step for big metal 3D printed parts – and a new maritime material - TCT Magazine — Google News: turning points
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjJkMV9zcThabURZazJidTJqXzFCdEppV2VPWkk2YmlfNGQ2cllibGlTLU5MUzdQak4yd3dZZGYtNzhXMFNHUkxVWHRrWC1CMkI1MEhYNGFjMDQtdzVTTXRUT3pkdnc3WUwyd1Q3a0hTNDJYNEJaSS1XQzhSR3JBYmFqSVBIRWYwOGtLa09fYXBIVU5mWHFR?oc=5
+
+13. Cold Spray Metal 3D Printing Tech & Printers - All3DP — Google News: customers and market
+   https://news.google.com/rss/articles/CBMickFVX3lxTE1iN0JHS3lzOElvQVNCV09JNXBvTndCNVFKVDNEWVpFTU9qU1p1MkVJTWhQa3JETGVzNWlrRHV6d191U3BGa2t3TGk3dFE2U0k3UUF4TGFpNkdjbWJGLWdkcHdxdFhjTy02YmJmMHhzZ2I2dw?oc=5
+
+14. XSPEE3D and TitanSPEE3D define SPEE3D's printer line — spee3d.com
+   https://www.spee3d.com/product/xspee3d/
+
+15. XSPEE3D and TitanSPEE3D define SPEE3D's printer line — spee3d.com
+   https://www.spee3d.com/wp-content/uploads/2024/04/XSPEE3D-Specifications-Sheet-04-1.pdf
+
+16. XSPEE3D and TitanSPEE3D define SPEE3D's printer line — spee3d.com
+   https://www.spee3d.com/introducing-titanspee3d/
+
+17. CAMRE, SPEE3D produce mission-critical parts at sea during RIMPAC 2026 - Asia Pacific Defence Reporter — Google News: leadership
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXlyY2JUb3ZyQ1hLdkcxaUFLRWpqcS1aMFhyaXIya2wtR2VpTFR6WUx3MlgyUk1ONDQtMDNnVG9PVFNJTXN6VlZvX1VGYlp2MkxGdElZQXFaTEhRQVB6T3ZKNzA2dVlzTFB4Q09DMWJfWXlXZ3lZMWpMSWFJcXBxTG5lM2R6RjN6aVFINWhfRTlTcUVfMjQ3X2txS0VvOHl3R0pLSWxMOU1hZS1hWmpsQ3FvS00?oc=5
+
+18. 3D printing project to speed production of critical naval system - Asia Pacific Defence Reporter — Google News: company overview
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjdlczMtby0zZVRBSmFjZmU5UG1lbjQ0RF92ZVp2UEVPRDRWNEpDRF9Kc1JaZ3JwNGxycXY5cHZPWlFDaDlsM2s0QWtuNzBISm85QlFOOURXbWlvbEpfbkVBTFRXb19fTVRqQVdJeEdIV2RlalhzMV9nRzVla2RabzFCWDNNd3VsZ05IbGIxdjdIN2I1MkVtWndrXzlxNG9xWkdNOUQxWHE3ZXNBZ1E?oc=5
+
+19. US Joint Effort Tests At-Sea Metal 3D Printing, RIMPAC 2026 - 3D Printing Industry — Google News: company overview
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxQelplOHBMVFhjbmN1dXFJazM1d2wyWFNhWjZxeHJ2UDVUVDI4Q1BJSnEyakdCVERxRlc4U2hhNzBCeUxBZWo2U21iSDJ3V0kwR01sbzdFcXhDTTZLVG1vZnMyQ1FXazkwdV9VZGlVX3J2aS03bUZBT3FWUXVVWGNxV1lKaTU0ZjJrSWExWjM5QkFEUGtMWVNEdmI3bkV0cnJuRW81Uw?oc=5
+
+20. Cold Spray Metal 3D Printing Goes to Sea at RIMPAC 2026 - Marine News Magazine — Google News: company overview
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGg3VmVpMk1yNkFDWVdrV2NqdTZWNVdHLU1sbk5xRExMNElxajY0c3hnZnpzT3ROdmxNR08xbmlYVVRQUXUzUmx0S3JSZEVhcjkyNU9KYTdHTDZZTXpKRjdFRFkzM284dGxab0xmWUt6Uk9sa0Fka1VHZkpJSUVaQw?oc=5
+
+21. SPEE3D sells printer to Austal USA - Australian Defence Magazine — Google News: strategy and future
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3BucTFOMTZ1RWdJRi13ZEgyaDd5RENOajZ2UWc0ZGZXZS1sdEN5UVM4bDVOUWlvNHRKTzJsd2Z2cjBwOFI1QWhSUjZTb3Y0MC1UZHpvaHI4UUxDMkFwUXg3NUEyeURDRDB2QkFlVzBjX3lhNFlYZThNeUlrQWdLMUUtckx2eUFI?oc=5
+
+22. SPEE3D Brings Patented Cold Spray Technology to Australian Manufacturers Through Partnership With Nupress - Business Wire — Google News: customers and market
+   https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX09iMG1JbFBweG9JZDNSdGE4ZEgyUUFnQkdpRmpEVEZxSUVqbzdiMDVQZ3JCTFVwMHhVT0ZBWXAwcEJjTzQ3NV9WVjhacXNjVjFEUV83NEtlZmdFQXVJMk02QW5IS1dzdFdXXzVqalVmV2t5T3lLcFFJcERuMFh4aW5IR1Y5SEZ1ZHVrTXJmeXpyRjBsanZ6c2lSVVd6NjR1RkRsVnVzSVgya2pwOXdiMDZiTTVhZml6NE9CelhJd2NWMkV3MDA5dHhUd0dJRTFXS0RjdXpMTkJQeUkycjloM01xYmpIRHdCXzFjUThTNzN1bjVV?oc=5
+
+23. Defense and maritime customers pull SPEE3D into expeditionary use — news.google.com
+   https://news.google.com/rss/articles/CBMimAFBVV95cUxQamN5a0ZKakVna2haNHh5N1dNWTZfYXNWOFBXWG5US0J6Z2ppNW5fcnBwQUMybDdwRmRWUkt5ZHl6N1Q4OTVsSG1mbGxyNk9xYnhQeHhHR1JpNUFEVmlnLWtDRjJ1QU5HSFU5NEFWTVlUZnc1RHVqM2Y4ZV92T0x0cnBGWGg2TVhPV3hGTnR3bHZZX3VhY3Z5Mg?oc=5
+
+24. SPEE3D Features Fusion 360 in Metal Additive Manufacturing Simulator - Autodesk — Google News: company overview
+   https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlZCNEd4cmtxSGlLMi1tUHE5RG5LRHQzZlQ5ZEkzQ0tPdE5xNzVPbV8xRjFza3VVcVRFdHdQdlhZVDRTYS0zcjlKNlZydGdLN0Fnb0l5VVB6U1VUc2lYeGZzNVJydnVZV0FPUmY3OHZDcElSXzJVUXNweHRSMUFoMWJ5MGlFbEJqbmxuNkR3UVlTaEJhVGsxbmJ1Rm8xalRZSU9TWkt2Y0JDdGY4Uko3dVlmSUoweDdNNUsw?oc=5
+
+25. SPEE3D’s ACTIVAT3D copper kills SARS-CoV-2 virus on contact surfaces - Metal Additive Manufacturing magazine — Google News: leadership
+   https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWtRODdPN0FUZ0tkRDBoZ05mbTRqSVdFdmJqaEd0R1l5YjNmLUlpU3pYZ3Z2Y193LVBkamdBZld4NVVZM295TV9UOGYzeHdEZ2JsWnFPZll3c1FhdjB5d2ZHSGxsNERrbERCaERQdHJOS3hxb09qZ0NtWWhFdW5kNXVyNVZVN24zRjVFOFhBS005Mms5UkVFYw?oc=5
+
+26. SPEE3D’s technology is shaping the future of how metal parts are produced - Manufacturing Today — Google News: products and technology
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGNTYUlWSWJ1akRvT21BTDZlNHB5bXlfSG1zSUJ4MDJUNVhiX3ZyZVlVdGREUE05MzA5cEptNnRoMjZ6LW5aX0xGNFVjdV9PYTdtMWpJbmRHbURBUGhQTWtZVG1URjQtNUliZ3RxbnNjaWxHZnppQVBCZ2tLVDNUWklJYWk5b1hTQXg3enMxbTFfT1lQMXZCUDZaSGJ1XzJQOG0wRExmQzY2MS1qRDA4?oc=5
+
+27. Patented cold spray plus materials and simulation form the moat — pitchbook.com
+   https://pitchbook.com/profiles/company/246872-26
+
+28. Patented cold spray plus materials and simulation form the moat — spee3d.com
+   https://www.spee3d.com/wp-content/uploads/2026/11/SPEE3D-Press-Kit-2026.pdf
+
+29. One moment, please... — spee3d.com
+   https://www.spee3d.com/technology/
+
+30. SPEE3D to mass produce 3D printed rocket engines with SPAC3D project - 3D Printing Industry — Google News: customers and market
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkVfVDQxcVdib1EzQXl4Sk94eDNNaHpDRU5wOHhNVGdERzBOcDdDS1g3d19SbnV2SFY3b19jNUJFUC1yM3VVU19KeFBUbEJocHBjQjFnOHRUcmY0Z29Wd0dBLWdNbU40X2hKYnNJSHRzXzRjZHdOV1djRGxrQnlfSHlnTVExMXR1eDFwRFRaVDB0ZFc5OFIwLVZBZVVocnJSQk53YkV3RTBkQlhXVk1mVHB3?oc=5
+
+31. Spee3d looks to mass produce metal 3D printed rocket engines in Australia - Engineering.com — Google News: turning points
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEJyMXRmeC1rWWwydF8wTFJjaEhkd3FjdEpncFpNRHl3LUxaa1RBR1Jsa0U5OHlfWnJpVzhyRVFhRlNNclFpVW1zNEtmN1ZrSElZU204bXRBRFVGakpibmZ4dGw0OF9MeE9kWm52TTJIY0REZGtScl9JaDNlSnBOZjZuODZ1Tkt1dUFhSVdjdnBweTJEcDFrRW5iYWE0cWU5ckNoeA?oc=5
+
+32. SPEE3D announces manufacturing facility and applications center in Durham - NH Business Review — Google News: strategy and future
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzAyYmI3MVBvLTc0clBuWE9mWTdzOERhNk44Z3R6eEZCMkd6dlk3Zzd1NFhzUjhTeFR1bjV4QkUwckN1QThDR1RMV2hSVXBTRnZwX3NQVHl5cTlqb1E0TDdzYkVPcXVoM0VCaDVSSXVyWTY4R0lxbnBsamNOME1WQWtlc1Mwc1luaGdsOGF5N3NaM1hYSXN2U3p0QQ?oc=5
+
+33. SPEE3D launches Darwin manufacturing facility as part of Asia Pacific expansion plan - Australian Manufacturing — Google News: products and technology
+   https://news.google.com/rss/articles/CBMixwFBVV95cUxPVjRXbTdrallNQnJ6T0VpbUlxaGt4TFdmRnZjaER4NURDcGROcDJJTkFiWWNhQUpQTTUwVXlUaW9GcWZfbFFvb2pmM0FBenZsNXFMcnBNUGVKNmFXaktKLXhWc05NOGtoYU1GMHZaaElhMUJmZHZoQkNGNjNhYnVZaUxvdkRQZjQ4N1ZmWV8wRXZJdFBQZkk4UkVTX0NfVGNwc0V4NVBWRWY1TE5LNlJOQU50aE1nNDBCQ0NrSDA4eXF1cEE4RDhB?oc=5
+
+34. SPEE3D kicks off 50-factory Asia Pacific advanced manufacturing network - Asia Pacific Defence Reporter — Google News: customers and market
+   https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1E2NkMyZG03ZlpCYjR6TmdLNlBoT1hmM09sTHFKSlRPR0JzSTkwSlZxNzNjWFNLNll2b093OHkxS1ZHVUpFVEVtc0F2dlFuZ3hyY0x5WU02TU4wUmc0d2tYRGs4M1NVOHRzMkt6UEhfc3RLcGRyZzFFYVZXQjBUMzBzT3pXX2poYnBDb0xvZzhDOHFqTzlpX0tKZzBNNFJYVVF2YUdSbndhNHhMLUlJT25LZ2FNdUE?oc=5
+
+35. From SPAC3D rocket ambition to a 50-factory network — spee3d.com
+   https://www.spee3d.com/spee3ds-space-program-announces-success-of-first-test-trial/
+
+36. From SPAC3D rocket ambition to a 50-factory network — ex2.com.au
+   https://www.ex2.com.au/news/spee3d-tests-3d-printed-rocket-engine/
+
+37. From SPAC3D rocket ambition to a 50-factory network — 3dprint.com
+   https://3dprint.com/295666/3d-printed-rocket-test-fire-heralds-space-future-for-australias-spee3d/
+
+38. Australian Army push metal 3D printing to extremes - 3D Print magazine — Google News: leadership
+   https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlBzeDBBQ3pNOFRxdk91bDI1aGJfRGx6MDRpb2kzTEI4ZEoxWnFrQmtSZ29ON2lpeHhJaXVMcm9WVzl4WGpTYTNrYXc4Y3g2RkVLRUlkOXU3bDRSc0xxb1g0SUZ4M2FEQXZZUVpNU1dZVWRrS0RtYl9DaHdsTlhtNVZ6OEHSAYoBQVVfeXFMUGdOTXFhS3dZY25adG1lMUhLdDRxSlVHeWk4Z3M1SUVSbVpJTWJmZHh4V0x5X3lIN012bXF4MGRCTVRLbDhxX2N2NTdSelUtTWFCOU9qQVNDTjF4aEhhYm5McU53U09XNXd6eXNlUS1lSkZTWkpvTWdHMnlOVlhRNjNDOWdrcG56STJR?oc=5
+
+39. SPEE3D showcases "world’s fastest" metal 3D printing technology at Formula 1 Australian GP - 3D Printing Industry — Google News: leadership
+   https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGxfZl9nSXRTUGlySEFTRGlKMm9kOFN0Tk80b1ZLdFktOEJZc1Rsd0llb3RKZkh3Q2hMZ3pCWFJSVmo1Q1RoOVlPVU1jNG93bXlxa3M4Ym1kWHRvUzJna094NVA5cUFjUmNNSFA2S290dVI0dXkzSXVSbldWUUUzRFAzZTNoLTdMOEoyS0pmUXctMThSU3BqUVNBakpUMmR1bFExdVBTdi1uTFM1a3hFeWRyN1BtckprbmRMdDJGQnZxTHhJWUU3TU5xOA?oc=5
+
+40. One moment, please... — spee3d.com
+   https://www.spee3d.com/about/
+
+41. Early validation came from Army, copper, motorsport, and Australian manufacturers — business.gov.au
+   https://business.gov.au/grants-and-programs/cooperative-research-centres-projects-crcp-grants/customer-stories/spee3d
+
+42. SPEE3D appoints Bryan O’Connor as Global CEO - Metal Additive Manufacturing magazine — Google News: leadership
+   https://news.google.com/rss/articles/CBMieEFVX3lxTE42dXlfTlcxZ1NPa2JUSnhtTmU2WklYZm93UHZvU0lzOU9FdC1QcDhMREhJOUFMMGtkMGJ1eG5DeXRpM0poTVdFa2lhd2RLMVgtTkpTN3VXd1hIMU1pOElWMHpOZFJETThMT2JXRmZySmZfRXAwcm9sXw?oc=5
+
+43. SPEE3D Appoints New Global CEO to Support Expanded US Focus - 3DPrint.com — Google News: company overview
+   https://news.google.com/rss/articles/CBMikAFBVV95cUxOalprZGM0ZkhESlp5MjZLNU54cUNuVkhjakR2bW00aFV6b3J2amFYTE85X0xZa1VrZUdMV2E4ZmpkZm9QZUpDLTRmZnhKV0V4MFNEdXlNQ0ZvNl9qVDJnVE1qVVBkOXlhb0JxbzVFRk1MUEg2Y2tRRTA2QVlUSW9ZUTR2ZGQ1NWZyd25qM2NoVnrSAZYBQVVfeXFMTlVGaE1YMEdLcHZaUThvQ0c0ZUM2RDVrR015blZPNVo5NmRlV2ZjTnZxblViQi1veFl5LXRrN1JxQnBxTjFmR3EyQ3NSSHFyYmhiTHY1YTU5T3dzQWVlZFlQbkd2NS1ubFR0OFFLbVREcTZLOENXaTlBR0Z6NTI4WWFkcURZcWVkbEEwa20yMWtiZkhxa0J3?oc=5
+
+44. Spee3d appoints Global CEO - Australian Defence Magazine — Google News: history and founders
+   https://news.google.com/rss/articles/CBMifkFVX3lxTE1fN0kwRXZud1ZWR25VRkNRbGRnQ016OXZ5ZHl0SktqdHZtS3FSbXF5NTk1Wkc4RkIweFJKVzhYenVVVlV1RWlfQmJlb2tqUFRsc0hfRlFISzVOdlhuMEdiYllYNDF2emo4dDZ6YzllVjA2ZFdJcWd4SXVMTlRLQQ?oc=5
+
+45. Bryan O'Connor takes over as Global CEO with a U.S. focus — spee3d.com
+   https://www.spee3d.com/spee3d-welcomes-new-global-ceo/
+
+46. Bryan O'Connor takes over as Global CEO with a U.S. focus — 3dprint.com
+   https://3dprint.com/332364/spee3d-appoints-new-global-ceo-to-support-expanded-us-focus/
+
+47. SPEE3D Takes Deployable Cold Spray AM on the Road in European Tour - 3DPrint.com — Google News: leadership
+   https://news.google.com/rss/articles/CBMimgFBVV95cUxQWTQtZk1HOG1STTdrbEEtUWw2MnpIYnhibS1VYm80eVFLSy1HeHNQRUs3UHFvc1BMaUpVWnNJU3k3Ql9xdkd4X1ZUSW1jVHotWnZaU2Y2ejJQaXN1RGw2UWlLQXo2NHJqODcxQ1lJRWJkbmpCeVlSZHMtbzhVbmlRSFcyNFdPTUY4bkdjVFJZSy1vbkxMeTN5X3ZB0gGfAUFVX3lxTE1IbWs1aHpfOFh1ck1ORzBNbjRPNmptcDk0VDBkQ01Qb0lwOW9DMHdfbDBFTFI4MHZFX0FNMmdVSG44Rml1S3Bva19NSEdIQlJPTTA2MGNobXV6X2h2MXZsMWRGcWZ1Q2tsQzlHaGtxYzdpdFhCMVNjWDFFZkZFZW1URjdNM2xtemc0XzlPLWlud2NuZUNMTGZZa004aGlmZw?oc=5

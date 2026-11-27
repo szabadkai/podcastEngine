@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "number": 32,
+      "date": "2026-11-27",
+      "title": "SPEE3D: Cold Spray, Fast Metal, and the 50-Factory Question",
+      "description": "SPEE3D built its name on cold-spray metal printing that trades laser precision for speed and deployability, from Army projects to printing parts at sea during RIMPAC 2026. Alex and Jordan trace the founders' process bet, the XSPEE3D and two-tonne TitanSPEE3D, a late-2026 CEO handoff, and a planned 50-site Asia-Pacific network that so far has one operating node in Darwin.",
+      "duration": 1402,
+      "fileSize": 22439435,
+      "releaseUrl": "https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-11-27/episode.mp3",
+      "guid": "layer-lines-weekly-2026-11-27",
+      "transcriptUrl": "https://szabadkai.github.io/podcastEngine/transcripts/2026-11-27.txt"
+    },
+    {
       "number": 31,
       "date": "2026-11-20",
       "title": "VulcanForms Buys 200 EOS Printers, and Why That's the Strange Part",
