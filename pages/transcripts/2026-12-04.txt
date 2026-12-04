@@ -1,0 +1,170 @@
+Layer Lines Weekly — AMT Goes Dark: Who Keeps Your Machine Running Now?
+Episode 33 · 2026-12-04
+
+Alex: A tunable escapement. On a printed pocket watch. Tom's Hardware had a write-up this week on a maker who goes by Nerdy3D, and I have watched the balance wheel ticking back and forth more times than I'd like to admit. Glow-in-the-dark dial. Clear exhibition windows so you can watch the gear train going round. It's gorgeous, and it runs.
+
+Jordan: The escapement is what gets me. That's the bit of a mechanical watch that lets the stored energy out in tiny, even pulses, and the tolerances are brutal. Get the geometry a hair off and it either races or just... stops. Doing that in plastic, on a desktop machine, where your layer lines show up as surface roughness on the gear teeth? That earns some respect.
+
+Alex: And it's tunable, which tells you they knew it wouldn't come off the bed perfect. You print it, it runs fast or slow, you adjust it. That might be the most 3D-printing design decision I've ever heard of. You design for the fact that your printer is going to lie to you a little bit.
+
+Jordan: Design for the lie. Put it on a shirt. I wouldn't call it all-printed. Watches usually want a proper metal spring somewhere. But that's beside the point. Somebody made plastic keep time on a hobby machine. As far as I'm concerned the week is already a success.
+
+Alex: Which is a nice place to start, because the rest of this week is about things that stopped running. This week the big numbers are loud: nine million, two hundred fifty million, thirty-five hundred bucks. Every one of them deserves a second read. But the story that matters most is a quiet one: who's still around to keep your machine alive five years after you bought it. Welcome to Layer Lines Weekly.
+
+Alex: So. AMT, the post-processing company, has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Markforged is shipping copper on the FX10. 3D Systems booked a big SLA order for casting patterns. Titomic landed a contract with a very large ceiling. And a Kickstarter wants to put metal sintering on your desk for thirty-five hundred dollars.
+
+Jordan: Fair warning, the Kickstarter is where I'll get grumpy. But the AMT story is the one I keep chewing on, because it isn't a hype story at all. It's a 'what's actually in your spares cabinet' story. I'd bet a lot of shops woke up this week and realized they didn't know the answer.
+
+Alex: Let's start there. My take is that this is the scariest kind of 3D printing news, and it's scary because it's boring. No meltdown, no scandal. A company built machines people use every single day, and then it just stopped. TCT and 3D Printing Industry both covered AMT going into administration. Trade reporting puts the date at November 30th and says it stopped trading straight away.
+
+Jordan: Quick translation for anyone outside the UK, because 'administration' sounds like a bit of paperwork. It's an insolvency process. An administrator gets appointed and takes control of the company. Their job is to rescue it if they can, or sell off whatever's valuable to pay creditors. So 'entered administration and ceased trading' means the lights are off, and someone is walking the building deciding what's worth money.
+
+Alex: One of the things worth money was the vapour smoothing. Let me catch people up on that, because I think most folks who print at home have never seen one of these machines. If you've ever held a nylon part off an SLS or Multi Jet Fusion printer, you know it feels kind of chalky. Grainy, a bit porous. It picks up grime from your fingers.
+
+Jordan: Sugar-cube finish. Lovely for a prototype. Terrible for anything that touches skin, or fluid, or gets handled every day.
+
+Alex: So vapour smoothing puts the part in a chamber with a solvent vapour. The vapour condenses on the surface and softens the very outermost skin just a touch, so it reflows smooth and sealed. You go from sugar cube to something that looks close to injection-molded. AMT's PostPro machines were one of the big names in that, and the Pure line was their greener-chemistry version.
+
+Jordan: People underestimate that it's not cosmetic. Sealing the surface is what lets a printed part pass as a production part. It stops the part soaking things up, it's easier to clean, and it closes up the little surface pits where cracks like to start. For a lot of medical and consumer-product work, smoothing is what makes the part shippable at all. If your smoother goes dark, your printer is suddenly making very expensive prototypes.
+
+Alex: And there are a lot of these machines out there. 3DPrint.com cited AMT's own figure from as recently as April: more than nine hundred post-processing systems in about forty countries. It's AMT's number, so treat it as ballpark. Even so, that's hundreds of shops with a machine on the floor whose maker no longer exists. That's a lot of people suddenly reading their service contracts very closely.
+
+Jordan: Here's the good-news half, though. DyeMansion confirmed it acquired AMT's green vapour-smoothing technology, and TCT laid out the pieces: the complete patent portfolio and IP, the PostPro Pure technology, and the product rights to the PostPro SF100 Pure. No price, no detail on how the deal was structured. But a serious company bought it. It didn't just evaporate in a liquidation auction.
+
+Alex: Evaporate. I see what you did there. I'm a little wary of how that part gets read, though. When I was reporting on this space, every acquisition announcement said 'we've acquired the technology.' And every reader email I got afterwards said 'okay, but who do I call when it breaks?' Those are two very different promises.
+
+Jordan: They really are. And DyeMansion isn't a neutral rescuer here. They're a direct competitor with their own vapour-smoothing systems. So there's a perfectly sensible reason to buy a rival's patents and product rights that has nothing to do with lovingly supporting every SF100 Pure in the field. Maybe they keep it going as a product line. Maybe they move those customers onto their own machines over time. Either would be rational.
+
+Jordan: And I don't mean that cynically. Migrating people is often the honest answer, because supporting a competitor's old platform forever costs real money. But if you own one of these machines, you want DyeMansion to tell you which path it is, in writing, before you plan next year's production around it.
+
+Alex: And all of that is only the Pure side. The deal as announced covers the green vapour-smoothing tech. AMT made other kit too, and that announcement just doesn't speak to it. So if the AMT machine in your shop isn't an SF100 Pure... where does that leave you?
+
+Jordan: Somewhere murkier. So the practical advice this week is pretty unglamorous. Walk over to the machine. Write down the model, the software version, the consumables it eats, and the wear parts you've replaced in the last year. Count what's on the shelf. Then work out how many months of production that buys you, because that's your runway while this gets sorted out.
+
+Alex: That's such a different conversation from how we usually talk about hardware. We spend all our time on how fast, how precise, how cheap. We almost never ask what happens when the company behind the machine is gone, and that turns out to be the question that matters.
+
+Jordan: Because that question doesn't fit on a spec sheet. But it decides whether you're still running in year five. I'd rank 'how replaceable is this vendor' above half the numbers in any brochure. Nobody puts it in the comparison table, and everybody ends up caring about it eventually.
+
+Alex: Speaking of companies people have been nervous about: Markforged launched something. Copper on the FX10. TCT pointed out it's the company's first product launch since Stratasys' deal to buy assets from Markforged fell through last month. My first reaction was relief, if I'm being honest. A company putting out a new material is a company that's planning to be around next year.
+
+Jordan: I'll take that read. And copper is a smart pick for a sign of life, because it's a material people badly want from additive and mostly can't get easily. Induction coils, heat exchangers, electrical connectors, anything where heat or current has to move through a weird shape. Machining that kind of geometry from solid copper is miserable. It's gummy and it smears all over the tool.
+
+Alex: So what does 'the FX10 can now process copper' mean in practice? I'm picturing someone loading a spool of copper and peeling a shiny copper part off the bed, and I strongly suspect that's not what happens.
+
+Jordan: Probably not, and it's worth unpacking because that wording hides a lot. Markforged's metal approach has historically been bound metal: metal powder held in a plastic binder and printed like a filament. What comes off the printer is called a green part. It's mostly metal by weight, but the binder is what holds it together, and it's fragile. Then you debind to pull most of that binder out, and sinter it in a furnace, where it shrinks and the particles fuse into solid metal.
+
+Alex: So the printer might be a third of the process. The visible third, but still a third.
+
+Jordan: Roughly, yeah. The announcement doesn't spell out the full chain for copper, so I'm not going to assume it. But if it is bound metal, then 'can now process copper' really means 'can now make the copper green part.' The next things you'd want to know are what furnace, what debind step, and what cycle.
+
+Jordan: Copper is also a fussy metal to sinter. It oxidizes readily, so atmosphere control matters a lot. It shrinks a lot. And the whole reason you buy copper is conductivity, which drops off with porosity and impurities. So the numbers I'd want are sintered density and conductivity, and the launch coverage doesn't include a datasheet with either.
+
+Alex: That feels fair rather than gloomy to me. It's a launch announcement, not a white paper. I'd just love to see somebody print an induction coil on one, sinter it, and put it on a meter. That's the test that tells you whether you've got a real copper part or a copper-colored one.
+
+Alex: Bigger machines now. 3D Systems booked a multi-unit order worth about nine million dollars for its SLA 825 Dual-Laser systems. TCT, 3D Printing Industry and 3DPrint.com all ran it, clearly from the same press release. Delivery is in the first half of 2027, and the job is large, high-precision polymer patterns for metal casting. Jordan, I feel like this is your favorite kind of boring.
+
+Jordan: It is my absolute favorite kind of boring. This is one of the least hyped and most useful things additive does. Quick version of investment casting: traditionally you make a wax pattern of your part and dip it in ceramic slurry over and over to build a shell. Then you melt or burn the pattern out and pour molten metal into the cavity it leaves behind.
+
+Jordan: So the pattern is sacrificial. You need a fresh one for every single casting. That's where printing comes in.
+
+Alex: Because making wax patterns normally means making a mold first, which means tooling. That's slow and expensive when you only want a handful of some big, weird part. You'd spend months and a small fortune before pouring any metal.
+
+Jordan: So you print the pattern instead. SLA suits it because the surface finish carries straight through into the metal. The trick 3D Systems has used for years is printing the patterns mostly hollow, with an internal lattice. When you burn the pattern out, it collapses inward instead of expanding and cracking the ceramic shell. That's clever engineering, and it's been quietly paying the bills for a long time.
+
+Alex: So the headline isn't 'SLA does something new.' It's 'someone wanted enough of the old thing to buy a fleet,' and I like that. The one place I'd raise an eyebrow is 3D Systems calling it one of the largest industrial printer orders in its history. Largest compared to what? They don't offer a comparison, and they don't say how many units it is.
+
+Jordan: Yeah, 'one of the largest in our history' is a phrase doing a lot of lifting with nothing underneath it. Same goes for treating this as proof of booming demand for the whole category. It's one order. It's a specific order with a delivery window, which I'll take over a vague 'strategic partnership' any day. But it's one order, and the revenue lands next year.
+
+Alex: Which leads nicely into the other factory story, because it's all about a number that may or may not land. 3D Printing Industry reported that Titomic's US subsidiary won a sole-source IDIQ subcontract with a ceiling of two hundred fifty million dollars, running through the end of 2031. It's for their cold-spray metal additive tech. And I want to be excited, because cold spray is such a cool process.
+
+Alex: You're not melting anything. You fire metal powder through a supersonic gas jet, and the particles hit the surface so hard they deform and stick. You build up metal that never got hot enough to melt. That's why it's so good for repair work: you can add material back onto a worn part without cooking the part underneath.
+
+Jordan: It's a terrific process for the right job. So let me be the IDIQ guy for thirty seconds. It stands for Indefinite Delivery, Indefinite Quantity, and it's a contract vehicle you see constantly in US government procurement. It sets the terms and a maximum, the ceiling. Money only moves when the customer places task orders. Two-fifty is the most it could ever be over five years, not what's been ordered.
+
+Alex: And there's no minimum disclosed? Nothing like 'here's the first task order'?
+
+Jordan: Not in the coverage. So the first question isn't 'wow, two-fifty.' It's 'what's been obligated so far?' The sole-source part does mean something: they're the only supplier on this vehicle, which tells you somebody is comfortable with the tech. But I'd want firm orders and qualification milestones before I believed any of the headline number. Titomic is listed in Australia, so its exchange announcements are where a firm order would show up.
+
+Alex: Ceiling isn't revenue. I'm going to start mentally stamping 'up to' on every big number I read. And I'm keeping the cold-spray repair idea, because that part is still cool.
+
+Alex: There's no shiny desktop gadget for us this week. But I keep coming back to AMT, because I think that story scales all the way down to a bench in a spare room. Every one of us owns a printer that depends on some company continuing to exist. Hotends, proprietary nozzles, firmware, the app you use to send prints.
+
+Alex: I'll confess mine. My resin printer uses a vat film in a size I've only ever found from one place. Every time I tear one, and it's always halfway through a Warhammer squad, I reorder it and think: what if that page just wasn't there one day? I'd have a very nice paperweight and a lot of half-printed soldiers.
+
+Jordan: Same AMT problem, in miniature. Literally, in your case. Back when I was in industry, we had a machine whose maker got absorbed into a bigger company. Support didn't vanish overnight. It got slow, then a few parts were discontinued, and then a sensor died and we were pricing a whole new machine to replace a forty-dollar part. Nobody had planned for that day.
+
+Alex: Ouch. How did you get out of it?
+
+Jordan: We found a used one from a shop that was closing, which is not a strategy. Engineers have a name for this: single point of failure. Funnily enough, hobbyists usually dodge it better than companies do, because with open hardware a hundred sellers carry the same part. The proprietary bits are what bite you. The pretty, integrated, one-vendor bits.
+
+Alex: That's the trade-off nobody prints on the box. The integrated machine is lovely right up until it isn't. I'm not saying go full open-source on everything. I like my convenience. But it's worth knowing which parts of your setup have exactly one door you can knock on.
+
+Jordan: Okay. My grumpy segment. Studio 3e8 has a Kickstarter for something called the Mesa 1, which Hackster and PIM International both picked up. The pitch is a thirty-five-hundred-dollar desktop metal sintering printer that brings metal AM to, quote, any desk. And I'm going to stop you right at 'any desk.'
+
+Alex: Come on, give it a second. I'll be the optimist, because somebody has to be. Nearly everything on my bench used to cost a fortune. Resin printers were industrial equipment not that long ago, and now I've got one for painting minis. Why is metal the one category where the price can't come down?
+
+Jordan: Because the expensive part of metal isn't the printer. It's what we were just talking about with copper: debinding and sintering. You're heating metal to a large fraction of its melting point, for hours, usually under a controlled atmosphere so it doesn't oxidize. Add fine metal powder, which you don't want floating around a living room, and binder burnout, which gives off fumes. Electronics got cheap. Furnaces didn't follow the same curve.
+
+Alex: Okay, but that cuts both ways. If the thirty-five hundred includes a furnace and atmosphere control, that's a remarkable number.
+
+Jordan: Agreed! So that's my first question: does it? If it's the printer only, and the furnace, debinding and safety kit are separate purchases, then the real cost of getting a finished metal part is a totally different figure. The coverage doesn't make clear which it is, and the whole story hangs on that one number.
+
+Alex: Fair. And I'll concede the other piece too. A Kickstarter isn't a shipping product. It's a promise and a nice video. We've all backed something that showed up eighteen months late and half as good as the demo.
+
+Jordan: And it isn't alone. There's been a run of these desktop-metal pitches, SnowX's SnowPod among them, and none of them has independent validation out there yet. Here's what would convince me: someone who isn't the company prints a part, measures it, and reports density and dimensions. Plus real safety documentation for running the thing indoors. Then I'll get excited right alongside you.
+
+Alex: Deal. I'm parking my optimism, not throwing it out. If somebody really cracks cheap, safe sintering, it's huge for people like me. I'd be printing metal brackets for the house in a heartbeat. I just want to see a part on a caliper first.
+
+Alex: So, one thing to try this week, straight out of the AMT story. Spend ten minutes walking your printer. Write down every part only one company sells: nozzle, build plate, vat film, whatever's proprietary on your machine. Then for the one that would stop you dead, order a spare. Be your own sole-source risk manager. Titomic would be proud.
+
+Jordan: Add one more column to that list: what does each part need from the company besides the part itself? A login, an app, a firmware download? If the answer is 'nothing,' great. If it's 'an account on a server I don't control,' you want to know that before it matters, not after.
+
+Alex: Good homework for a dark December evening. Or go print a clock and see if you can get the escapement to behave. Jordan, I'll mail you mine once it's running.
+
+Jordan: It'll run fast. They always run fast.
+
+Alex: Then I'll tune it. Design for the lie, right? Thanks for hanging out with us, everyone. Go check your spares, be nice to your printers, and we'll talk next week.
+
+References
+
+1. AMT enters administration & ceases trading — TCT Magazine
+   https://www.tctmagazine.com/amt-enters-administration-ceases-trading/
+
+2. AMT enters administration; DyeMansion buys PostPro Pure IP — 3dprintingindustry.com
+   https://3dprintingindustry.com/news/amt-enters-administration-as-dyemansion-secures-postpro-pure-support-rights-257649/
+
+3. DyeMansion confirms acquisition of AMT's green vapour smoothing technology — TCT Magazine
+   https://www.tctmagazine.com/dyemansion-confirms-acquisition-of-amts-green-vapour-smoothing-technology/
+
+4. The End of AMT and What Comes Next — 3DPrint.com
+   https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/
+
+5. 3D Systems lands $9M SLA 825 order from aerospace/defense customer — 3dprintingindustry.com
+   https://3dprintingindustry.com/news/3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer-257685/
+
+6. 3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system — TCT Magazine
+   https://www.tctmagazine.com/3d-systems-receives-multi-unit-order-worth-9m-for-sla-825-3d-printing-system/
+
+7. 3D Systems Receives $9 Million Order for SLA Systems for Metal Casting — 3DPrint.com
+   https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems/
+
+8. Titomic wins sole-source IDIQ subcontract worth up to $250M — 3dprintingindustry.com
+   https://3dprintingindustry.com/news/titomic-awarded-sole-source-subcontract-worth-up-to-250-million-by-leading-u-s-defense-prime-257662/
+
+9. Markforged FX10 3D printing system can now process copper — TCT Magazine
+   https://www.tctmagazine.com/markforged-fx10-3d-printing-system-can-now-process-copper/
+
+10. Markforged Introduces Copper Material for FX10 3D Printing Platform - News and Statistics - IndexBox — GNews AM
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxQNS0xamxrRjlocUdwRld3VVpXb0dyRWRHbURlWVpjWXVUckpsSXZVOXFHV1I1TTFKWTZpbFY4Wkx3Mng0MGhQdS1IdzdfS0x5ejZtaG42YTNvWXFRT3Z3aWF1RmpYNmlEYVQ5YkxYdF9LVU1IeTQ0clREVDJfZVRmYjNXTkNjVXhFY0s0c2thR1MtdF9CNGpV?oc=5
+
+11. Prusa Connect Goes Local: Free to Self-Host, No Cloud or Account Needed - All3DP — GNews AM Companies
+   https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDRBek5Zbk1CRFVfN1UzMzg4T3RLd1FLNnFldHBta2FRVHVhVi1RWk5jMWZfWWdDSXcySDluOGNoWVUxTk9WeWgxMzY2c3JueEhjNTFpZzVxbFJ2eWdQb3hNVHljckdpNVBKR1BVSHdVaTgtTG5VWlNBSGtCRzJiMG82R1p2T2lZNjVrTUYtTVhpTlJaeVE?oc=5
+
+12. Studio 3e8 Aims to Put Metal 3D Printing Capabilities on Any Desk with the Mesa 1 Sintering Printer - Hackster.io — GNews AM
+   https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS2ZUNEFtNFdiWWU0SlFNUG1zeFQ0NjdFdUxIdzVhQzRIQVJpZVZocldSbU5jMnEzemo3aVJJemlqWFNTYkdyMGI2Z054MkZGYld5V2NpNlZ0TUMyQS0zbjlhZlU4LVFpLVFaMFFBQ3VEOXhEZ18yT1M0ckVWdlhYdWdSSFZBVE5OMkE3ZmRmTWtpNmpFQlVFVndQd1RzZWdyWmVnWURqMHdxS1VyZmpzVHNEX05HNGxjOXJDaTF3ZG1GR0g0OUpRNzJLektSSG5INnpsNXpHRnY?oc=5
+
+13. Studio 3e8 launches $3,500 desktop metal AM machine on Kickstarter - PIM International magazine — GNews AM Companies
+   https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWl1R0FscGswMTVYRV82UW91Q3pkZzdycTU2NHhsalhyVEF2dTRyRmR5VlV1NUNFdG43X2I1cy01RGZxVWNnQ014YnU1aGdzOE1MVDVsbDdkZlJ5Qi14Y0dFM0RpVlZYa2ViczMwWXdjWm1IU2RaVjIwNWYzQ2FZOVFtZUZ6QzRlRmFTSVBlckxsdVhScHpkNHptTWN3cHJP?oc=5
+
+14. Maker designs a working 3D-printed pocket watch — Tom's Hardware 3DP
+   https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows

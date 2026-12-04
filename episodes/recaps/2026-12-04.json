@@ -1,0 +1,20 @@
+{
+  "number": 33,
+  "date": "2026-12-04",
+  "title": "AMT Goes Dark: Who Keeps Your Machine Running Now?",
+  "topics": [
+    "AMT administration and DyeMansion acquisition of green vapour-smoothing tech",
+    "Markforged copper on the FX10",
+    "3D Systems SLA 825 order for casting patterns",
+    "Titomic $250M IDIQ contract ceiling",
+    "Studio 3e8 Mesa 1 $3,500 desktop metal Kickstarter",
+    "Printed tunable-escapement pocket watch"
+  ],
+  "threads": [
+    "DyeMansion's support-or-migrate plan for AMT PostPro machines, especially non-Pure models",
+    "Markforged copper sintered density and conductivity data, plus furnace/debind chain",
+    "Titomic IDIQ obligated amounts and first task orders",
+    "Whether Mesa 1's $3,500 includes furnace and atmosphere control; independent desktop-metal validation"
+  ],
+  "predictions": []
+}

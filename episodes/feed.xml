@@ -14,8 +14,8 @@
     <language>en</language>
     <link>https://szabadkai.github.io/podcastEngine</link>
     <atom:link href="https://szabadkai.github.io/podcastEngine/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>podcast-engine</generator>
     <category>Science &amp; Technology</category>
     <itunes:author>Layer Lines Weekly</itunes:author>
@@ -38,6 +38,28 @@
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>1aa65aa4-6725-411a-8b5c-a109f9cf36b6</podcast:guid>
     <copyright>© 2026 Layer Lines Weekly</copyright>
+    <item>
+      <title>AMT Goes Dark: Who Keeps Your Machine Running Now?</title>
+      <description>Post-processing firm AMT has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Alex and Jordan dig into what that means for shops with machines on the floor and no clear support. Plus: Markforged brings copper to the FX10, a big SLA order for casting patterns, why a $250M contract ceiling isn&apos;t $250M, and a $3,500 desktop metal Kickstarter that has to answer the furnace question.</description>
+      <itunes:title>AMT Goes Dark: Who Keeps Your Machine Running Now?</itunes:title>
+      <itunes:summary>Post-processing firm AMT has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Alex and Jordan dig into what that means for shops with machines on the floor and no clear support. Plus: Markforged brings copper to the FX10, a big SLA order for casting patterns, why a $250M contract ceiling isn&apos;t $250M, and a $3,500 desktop metal Kickstarter that has to answer the furnace question.</itunes:summary>
+      <content:encoded><![CDATA[Post-processing firm AMT has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Alex and Jordan dig into what that means for shops with machines on the floor and no clear support. Plus: Markforged brings copper to the FX10, a big SLA order for casting patterns, why a $250M contract ceiling isn't $250M, and a $3,500 desktop metal Kickstarter that has to answer the furnace question.]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-12-04/episode.mp3" length="18022025" type="audio/mpeg"/>
+      <media:content url="https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-12-04/episode.mp3" fileSize="18022025" type="audio/mpeg" medium="audio" duration="1126"/>
+      <media:title>AMT Goes Dark: Who Keeps Your Machine Running Now?</media:title>
+      <media:description>Post-processing firm AMT has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Alex and Jordan dig into what that means for shops with machines on the floor and no clear support. Plus: Markforged brings copper to the FX10, a big SLA order for casting patterns, why a $250M contract ceiling isn&apos;t $250M, and a $3,500 desktop metal Kickstarter that has to answer the furnace question.</media:description>
+      <media:thumbnail url="https://szabadkai.github.io/podcastEngine/artwork.png"/>
+      <guid isPermaLink="false">layer-lines-weekly-2026-12-04</guid>
+      <itunes:duration>1126</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://szabadkai.github.io/podcastEngine/artwork.png"/>
+      <yt:category id="28">Science &amp; Technology</yt:category>
+      <yt:madeForKids>false</yt:madeForKids>
+      <podcast:transcript url="https://szabadkai.github.io/podcastEngine/transcripts/2026-12-04.txt" type="text/plain"/>
+    </item>
     <item>
       <title>SPEE3D: Cold Spray, Fast Metal, and the 50-Factory Question</title>
       <description>SPEE3D built its name on cold-spray metal printing that trades laser precision for speed and deployability, from Army projects to printing parts at sea during RIMPAC 2026. Alex and Jordan trace the founders&apos; process bet, the XSPEE3D and two-tonne TitanSPEE3D, a late-2026 CEO handoff, and a planned 50-site Asia-Pacific network that so far has one operating node in Darwin.</description>

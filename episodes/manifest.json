@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "number": 33,
+      "date": "2026-12-04",
+      "title": "AMT Goes Dark: Who Keeps Your Machine Running Now?",
+      "description": "Post-processing firm AMT has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Alex and Jordan dig into what that means for shops with machines on the floor and no clear support. Plus: Markforged brings copper to the FX10, a big SLA order for casting patterns, why a $250M contract ceiling isn't $250M, and a $3,500 desktop metal Kickstarter that has to answer the furnace question.",
+      "duration": 1126,
+      "fileSize": 18022025,
+      "releaseUrl": "https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-12-04/episode.mp3",
+      "guid": "layer-lines-weekly-2026-12-04",
+      "transcriptUrl": "https://szabadkai.github.io/podcastEngine/transcripts/2026-12-04.txt"
+    },
+    {
       "number": 32,
       "date": "2026-11-27",
       "title": "SPEE3D: Cold Spray, Fast Metal, and the 50-Factory Question",
