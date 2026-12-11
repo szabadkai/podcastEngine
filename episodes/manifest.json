@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "number": 34,
+      "date": "2026-12-11",
+      "title": "Lithoz: Betting Ceramic 3D Printing Can Run a Production Line",
+      "description": "Alex and Jordan profile Lithoz, the ceramics-first additive company that sells CeraFab printers and Litha materials as a production process rather than a prototyping tool. They cover its research-rooted beginnings, the S65 platform and its new 4K Performance Pack, the KLS Martin implant channel, and Boom Supersonic's casting-core bet. They also flag what remains open: fired-part data, casting yield, and how little Lithoz discloses about its leadership and ownership.",
+      "duration": 1394,
+      "fileSize": 22298165,
+      "releaseUrl": "https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-12-11/episode.mp3",
+      "guid": "layer-lines-weekly-2026-12-11",
+      "transcriptUrl": "https://szabadkai.github.io/podcastEngine/transcripts/2026-12-11.txt"
+    },
+    {
       "number": 33,
       "date": "2026-12-04",
       "title": "AMT Goes Dark: Who Keeps Your Machine Running Now?",

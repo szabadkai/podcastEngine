@@ -1,0 +1,272 @@
+Layer Lines Weekly — Lithoz: Betting Ceramic 3D Printing Can Run a Production Line
+Episode 34 · 2026-12-11
+
+Alex: Welcome back to Layer Lines Weekly. This week is a company profile. Plenty of polymer and metal people have heard of this company without knowing much about it: Lithoz. Lithoz is the clearest case in additive manufacturing of a company betting that ceramic printing is a production process. In other words, something you install, qualify and run every day, rather than a lab curiosity or a prototyping trick.
+
+Alex: We'll get into where that bet came from, the printers and materials that define it, and the surprisingly quiet question of who's steering it. Then the big one: whether named customers in aerospace and medicine turn the bet into proven production.
+
+Jordan: I'll admit my bias up front. Ceramics is the corner of AM where I've watched the most impressive trade-show parts never make it to a shop floor. So I came into this wondering whether Lithoz is the exception or just the best-marketed version of the rule.
+
+Alex: Start with their own words, then. On its product pages, Lithoz calls itself 'the world leader in additive manufacturing systems for high-performance ceramics.' That's company copy. There's no independent market-share figure attached to it, so take it as a self-description.
+
+Jordan: Every equipment company writes some version of that sentence. The more useful signal comes from outside. Independent trade coverage of ceramic AM treats Lithoz as a leading player. VoxelMatters' 2025 survey of the companies driving the sector is one example. That's a reputation read, not a scoreboard, but it's not nothing.
+
+Alex: And the positioning is remarkably consistent. The applications pages list semiconductors, aerospace, industry, medical, dental, and research and development. There's also a serial production section, which Lithoz brands 'the industrial standard for serial production in ceramic 3D printing.' The flagship, the CeraFab System S65, is sold on 'maximum productivity' and 'stable precision, even at full production capacity.'
+
+Jordan: I read those as marketing phrases, because that's what they are. Nobody's published a test method for 'stable precision.' But the vocabulary tells you the customer. You don't say 'full production capacity' to a hobbyist, or to a grad student with a one-semester budget. That's a pitch aimed at a manufacturing engineer who has a part number and a delivery schedule.
+
+Alex: So where does a company like this come from? The founding chapter, the who and the when, isn't something Lithoz puts front and center in its public material. What it does show is the shape of the original bet. It's a lithography-based route to ceramic parts, which the company calls LCM. And it was developed with what its research-partners page describes as 'strong ties to academy.'
+
+Jordan: LCM stands for Lithography-based Ceramic Manufacturing, and the name is doing real work. Lithography means light defines the shape. Broadly, you're curing a ceramic-loaded material layer by layer with projected light. That's why the detail looks more like resin printing than anything extruded. Then the part has to lose its binder and get sintered, meaning fired until the ceramic particles fuse into something dense.
+
+Jordan: That second half is where ceramics humbles people. With resin at home, once the print comes off the plate you're mostly done. With ceramics, the print is just the beginning. The real shop-floor problem is getting it through the furnace in one piece, dense, at the dimension you actually wanted.
+
+Alex: Which might explain the early commercial work that is on the record. In 2018 Lithoz ran a webinar titled 'Creating Market Pull.' It was about identifying industry requirements for ceramic AM in high-temperature and wear-resistant applications. I love that title because it admits the problem. They weren't walking into a market that was begging for printed ceramics. They had to go find, and frankly build, the demand.
+
+Jordan: It's an unusually honest marketing title. Most webinars promise to explain the future. That one is basically saying, 'help us figure out where you'd pay for this.' And high-temperature and wear-resistant is the right place to hunt. Those are the jobs where ceramics already win on material properties. The open question there is shape, not whether the material is good enough.
+
+Alex: Then there's an independent marker. In February 2019, the Colorado School of Mines newsroom announced that its ADAPT consortium was welcoming Lithoz as a new member. Joining a university consortium like that is the kind of move a company makes when it wants to be in the room where industrial users and researchers hash out data and adoption.
+
+Jordan: And by July 2020, Lithoz's own site is publishing a piece titled 'A scalable ceramic 3D printing solution for serial production.' So in about two and a half years, the public language goes from 'help us create demand' to 'here's how you scale.' Maybe that was a deliberate pivot, or maybe the messaging was catching up with customers. You can't tell from the outside. The direction of travel is clear either way.
+
+Alex: And for listeners, that origin shape matters. A company that grows out of a process and a research network ends up selling know-how as much as hardware. Keep that in mind when we get to the materials, because that's where the research roots turn into something commercial.
+
+Alex: The printers follow that same arc, and I'd pick four products that explain the company. The center of gravity is the CeraFab System S65. It's the flagship, the one sold on productivity, and it has a sibling, the S65 Medical, aimed at medical work. Most of the customer stories we'll get to later run through an S65 of some kind.
+
+Jordan: That's a useful tell. The newest machine in a lineup is aspirational. The one customers come back and buy more of is the one that's been debugged in the field. When a platform keeps showing up in order announcements, that's usually where the vendor's real process knowledge lives.
+
+Alex: Second product, going the other direction: down-market. In 2021, trade coverage reported Lithoz launching an entry-level ceramic machine, the CeraFab Lab L30. The company pitched it at material development and small series.
+
+Jordan: 'Entry-level' in industrial ceramics doesn't mean something you'd park next to your desktop printer. It means a lower-cost door into the ecosystem for a lab or a materials group. Strategically, that's sensible. The people developing new ceramic materials and running small series often end up writing the spec for a production machine later. The company hasn't put numbers on whether it measurably widened its customer base.
+
+Alex: Third, going up in size. In 2024, develop3d covered the arrival of the CeraFab System S320, a large-format machine. I'll skip build-volume numbers; the point is the direction. If you started as a precision-lab company, that's the logical order. First get the parts right small, then make the door cheaper, then make the parts bigger and the machines faster.
+
+Jordan: Scale is where ceramics gets cruel, though. A bigger build often means bigger or thicker parts going into the furnace. Thick ceramic sections are generally harder to debind and sinter without cracking. So large-format isn't just a bigger vat. It's a harder process problem, and the customer partly inherits it.
+
+Alex: Fourth, the newest: the S65 Performance Pack, which Lithoz premiered at formnext this year for both the S65 and the S65 Medical. It's built on a 4K projection system, and the company claims doubled light intensity and a 60 percent resolution boost. The company's own release and several independent outlets covered the launch, so this is a real, launched product.
+
+Alex: What it doesn't have yet is a long-term track record. It's brand new to customers. The interesting reports will come a year from now, from shops that have run it daily.
+
+Jordan: And those two headline numbers are vendor specs. 'Doubled light intensity' and '60 percent resolution boost' come from Lithoz, with no published test method. In practice, more light per layer can mean faster curing, and more resolution can mean finer features. But there's a catch. A finer feature in the green part, meaning the printed part before firing, isn't the same as a finer feature that survives sintering. The number I'd want is dimensional data on fired parts.
+
+Alex: Still, look at what the product says about the business. Lithoz chose to sell an upgrade for existing S65s rather than only launching a new machine. To me that signals they see a lot of value in the S65s already sitting in customers' shops.
+
+Jordan: That's the installed base, and it's a customer-friendly move. If you've qualified a part on an S65, you'd much rather upgrade that machine than start over on a new platform. One caveat from shop-floor experience: changing the light engine can still mean revalidating some parts. An upgrade is cheaper than a full requalification, but it isn't always free of one.
+
+Alex: Which brings us to the section that's usually the juiciest in a company profile. With Lithoz, it's the quietest: who's running the place.
+
+Jordan: Quiet is the right word. On the leadership side, Lithoz publishes a mission page that leads with 'People first,' and a page of reference customers and awards. Independent trade reporting on its founders, executives, ownership, board or leadership changes is essentially absent.
+
+Alex: So we're not going to invent a founder personality or a CEO strategy. What you can say is that the public face of Lithoz is its machines, its materials and its customers, not its executives. That stands out in an industry where plenty of companies are known by who runs them.
+
+Jordan: For a buyer, it cuts both ways. Nobody signs an industrial capital purchase because of a charismatic CEO. You sign because of service response, and because you trust the materials will still be made in ten years. But ownership bears directly on that second question, and Lithoz's public material doesn't spell it out.
+
+Alex: 'People first' is a nice line, but it's a values statement, not an org chart. If you're evaluating Lithoz as a supplier, ask about ownership and leadership directly as part of due diligence. Treat it the same way you'd ask about spare-parts lead times.
+
+Jordan: So if the advantage isn't a famous leader, what is it? I'd argue it's a combination: the LCM process, a proprietary materials library built for that process, and the accumulated know-how to take those materials from printed to fired. No single printer spec is the moat.
+
+Alex: The materials page makes that concrete. LithaLox 360 is an alumina. LithaCon 3Y 210 is a zirconia. LithaNit 780 is silicon nitride. LithaFlux 211 is aluminum nitride. All four are listed as recommended materials on Lithoz's own site.
+
+Alex: For anyone coming from FDM, here's a way to picture it. Imagine your printer only ran well on one company's filament. But that company had spent years tuning every spool to the machine, the slicer profile and the post-processing. That's closer to the ceramics reality than the open-filament world most of us live in.
+
+Jordan: Good analogy, with one upgrade: in ceramics, the slicer profile includes the furnace. Slurry behavior, cure depth, debinding schedule, sintering curve. Each entry in a materials library is valuable because it implies somebody already worked out that whole chain. That's the logic of a closed ecosystem, where machine and materials are sold as a matched set. And it's what makes switching expensive for the customer.
+
+Alex: Lithoz also describes software as part of the package. So the pitch is the full stack: CeraFab printers, Litha materials, and the software tying them together.
+
+Jordan: The materials cadence is steady, too. PIM International reported Lithoz adding three materials in 2023. 3DPrint.com reported that same year that Lithoz launched a printable quartz glass. And this year, VoxelMatters and TCT both covered three material updates from Lithoz at ceramitec 2026.
+
+Alex: A steady drip of new materials is how a platform stays sticky. Each one gives a customer another reason to run their next project on the machine they already own. Lithoz is also pushing past single materials. It's run an online workshop pitching functionally graded ceramics as 'the next dimension of multi-material ceramic 3D printing.'
+
+Jordan: Functionally graded means the material changes gradually across a part. Say, one ceramic on one side transitioning to another on the other, instead of two separate parts joined together. It's a lovely idea and a brutal one in the furnace, because different ceramics generally shrink and expand differently as they're fired. If someone makes that routine, it's a real capability. For now, I'd file it under promising direction rather than everyday workflow.
+
+Alex: My favorite demonstration of the process, though, comes from research. DTU used LCM to make a solid-oxide fuel cell with a gyroid structure. That's the same wavy, continuous lattice some of us use as infill. Both 3D Printing Industry and 3D Adept covered it.
+
+Jordan: This is where the geometry argument gets real. A gyroid packs a lot of surface into a small volume. That kind of internal shape is very hard to get in a dense ceramic by pressing or machining. One headline reports roughly five times the power-to-weight of conventional cells. That's a figure from DTU's work as reported. The coverage doesn't lay out the test method or what 'conventional' means. So treat it as a promising research result, not a spec.
+
+Alex: Fair. But even with the asterisk, it shows what LCM is for. It's for shapes conventional ceramic processes struggle to make at all, not for making existing shapes a little cheaper.
+
+Jordan: Agreed, and that's the honest version of the moat. Lithoz isn't trying to win the alumina-washer business. It's going after parts where the geometry is the reason to print.
+
+Alex: Which takes us to customers, and the strongest commercial story is medical. KLS Martin and Lithoz produce patient-specific bioceramic implants printed with LCM. AZoM, 3D Printing Industry and VoxelMatters have all covered that collaboration independently, so the relationship itself is solid.
+
+Alex: The channel is the interesting part. Surgeons order through KLS Martin's IPS Gate platform. So in this case, Lithoz reaches the operating room through a medical company's existing ordering system. And VoxelMatters reported in September that IPS Gate also added Lithoz LithaBone TCP implants.
+
+Jordan: Now, the 500 number. In September, 3D Printing Industry reported that KLS Martin was set to deliver its 500th Lithoz-printed implant by the end of the third quarter of 2026. AZoM wrote it up as a completed milestone. Those aren't the same claim. One's a target and one's a count. There hasn't been a public confirmation since the quarter closed.
+
+Alex: So call it a reported target. Even as a target, it's a striking number for patient-specific parts, where every implant is a one-off designed for one person.
+
+Jordan: It's meaningful. I'd just stop short of calling this fully proven regulated production. The coverage doesn't detail regulatory clearances, and patient-specific implants live or die on that paperwork. What it does show is a medical partner willing to put Lithoz-printed parts in front of surgeons through its own ordering channel. That's a lot more than a lab demo.
+
+Alex: And Lithoz's site lists dental and medical instruments as separate verticals. So the company is treating medical as a family of markets, not a single partnership.
+
+Alex: Then aerospace, which has the freshest headline. Boom Supersonic ordered three CeraFab S65 printers to bring turbine blade casting cores in-house using LCM. Tech Times, 3D Printing Industry, AviTrader and TCT all reported it, with consistent details.
+
+Jordan: Casting cores are the whole story, so here's a quick explainer. When you investment-cast a turbine blade, the internal cooling passages typically come from a ceramic core sitting inside the mold. Metal fills around it, the core is removed afterward, and the passages are what's left. So the core is a sacrificial ceramic part with very complicated internal geometry. That's squarely Lithoz's pitch.
+
+Jordan: And yield is the word to watch. Tech Times ran the story with the caveat that casting yield is unproven. That's not a report of failure. It means nobody has shown publicly how many good blades come out per printed core. And in casting, a core that cracks or shifts doesn't just cost you a core. It costs you the blade.
+
+Alex: Three printers can sound small. A few weeks ago we were looking at a 200-machine metal order, and next to that, three is a rounding error. But this is a ceramic core application. Three dedicated machines in an aircraft maker's own building is a serious commitment to a process.
+
+Jordan: It's a serious bet. I'd just keep calling it a bet until the yield story is public.
+
+Alex: The rest of the industrial list comes from single-outlet reporting, but it makes a useful map. Aerospace Manufacturing magazine reported in 2025 that CeraFab printers were installed to build casting parts for Safran engines. VoxelMatters reported this year that Steinbach added two more S65s to its ceramic AM fleet. And TCT reported in 2024 that Evove uses Lithoz technology for its Separonics filter membranes.
+
+Jordan: Steinbach is the one I'd underline. 'Two more' means they already had S65s and came back for more. Repeat orders are the closest thing to a customer review that industrial equipment gets. Safran is the name aerospace listeners will notice. But that report doesn't say how many printers are involved or what qualification status the parts have. None of these reports gives you volumes, order values, or whether each machine is running production or trials. It's a credible list of reported deployments, not proof of production economics.
+
+Alex: Add research users like DTU, and you get the profile: medical partners, aerospace casting, filtration, academia. That's a high-end industrial ceramics supplier, not a broad-market printer brand. And Lithoz reaches the clinic through KLS Martin's channel. That partner model is worth watching as a template for other verticals.
+
+Jordan: Turning points, then, and I want to be careful here. The visible ones are all product and positioning moves, and that's only part of any company's history.
+
+Alex: Visible ones first. One is the serial-production framing around 2020. Pivot or messaging, it's where the public story shifts. It stops being 'what could ceramics do' and becomes 'how do you run this every day.'
+
+Alex: Two is the 2021 entry-level machine, which put a cheaper door on the ecosystem. Three is 2024's S320, the size step. And four is this year's cluster: the Performance Pack, the ceramitec materials updates, the Boom order, and the KLS Martin implant target.
+
+Jordan: I'd resist reading the KLS Martin number as the moment medical went from pilot to volume. It might turn out that way. But it was reported as a target, and a single count without context isn't a volume curve. I'd call it the most promising medical signal, not proof that it scaled.
+
+Alex: That's a fair edit. 'Most promising signal' it is. The Boom order belongs in the same category on the aerospace side: a strong signal, with the outcome still open.
+
+Jordan: The other thing to say plainly: the usual hard turning points in a profile don't show up in trade coverage of Lithoz. No funding rounds, ownership changes, acquisitions or layoffs. That doesn't mean the history is smooth organic growth. It means that side of the story isn't public, and nobody should fill the gap with an assumption in either direction.
+
+Alex: Which is striking in an industry where turning points are so often financial headlines. Lithoz's public history reads more like an engineering roadmap. From the outside, you can't tell whether that reflects stability or just privacy.
+
+Alex: So what should people watch? Start with the Performance Pack.
+
+Jordan: Here's what's confirmed: it launched, it's built on 4K projection, and Lithoz claims doubled light intensity and 60 percent more resolution. Still open: does that convert into qualified production parts? For anyone outside regulated manufacturing, qualification is the documented proof that your process makes the same good part every time. The signal I'd want is a customer saying they moved a qualified part onto an upgraded machine and kept it qualified.
+
+Alex: Second, Boom. The order is confirmed. Casting yield is the open question, and one of the outlets covering the order flagged it directly. If Boom starts talking publicly about printed cores going into blades, that's a big validation for LCM in aerospace. If it goes quiet, that's not a failure, but it's worth noticing.
+
+Jordan: Third, competition. Ceramic AM is getting more crowded, judging by VoxelMatters' 2025 survey and All3DP's 2026 roundup of technical-ceramics printers. Neither ranks Lithoz against specific rivals, so I won't either. But once a niche has enough machines to fill a buyer's-guide roundup, being early stops being enough on its own.
+
+Jordan: That's where the materials library earns its keep, I think. A competitor can match a resolution number in a press release. Building materials with known firing behavior and a customer history behind them is slower and harder to copy.
+
+Alex: Fourth, the unresolved basics: ownership, funding, leadership. None of that is public in any detail. If any of it changes visibly, it could tell us more about Lithoz's next five years than any printer launch. And one risk I'd add: much of the momentum story rests on a handful of named partners. That's normal for a niche. But it means one customer going quiet could change the narrative fast.
+
+Alex: So, the takeaway. Lithoz matters because it's one of the most complete attempts to turn ceramic AM into a production process. Printers and materials are sold as a matched set, customers come back for more of the flagship, and partners are putting printed ceramics into implants and engine casting work.
+
+Jordan: Who should care? Anyone working on high-temperature, wear-resistant or geometrically nasty ceramic parts. Casting engineers especially, and medical device teams. Makers too, honestly, not as buyers. This is what 'production' means for a niche process: materials, firing, qualification, repeat orders. The printer is the smallest part of it.
+
+Alex: And the one question to track: do Boom's casting yield and the KLS Martin implant count turn into publicly confirmed production numbers? At that point, Lithoz stops being the leader by its own description and becomes one on the evidence.
+
+Jordan: Show me fired-part data and repeat production numbers, and I'll happily say it on air. Thanks for listening to Layer Lines Weekly.
+
+References
+
+1. Lithoz: 3D printing for ceramics — lithoz.com
+   https://www.lithoz.com/en/
+
+2. Ceramic 3D Printers | Overview — lithoz.com
+   https://www.lithoz.com/en/3d-printer/overview/
+
+3. Ceramic 3D Printing: Serial Production — lithoz.com
+   https://www.lithoz.com/en/applications/serial-production/
+
+4. Discover the top companies driving the future of ceramic additive manufacturing - VoxelMatters — Google News: strategy and future
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxQcnFOQWs2aTRvTzAzUjR6blZsRFUxWFJiR3QyNE00Z2F2SWptdDhxOHJWeEkxNHlyM3Q5bDB2QV85al8tTXBiR2pJbDJzUUROQW1TOHlCelpmcDFUdnBtcENEMjFUdHRDeTRjeXlaM0plWW1KM0pNX3pHWWU5X21Ia0t1bzU4aUh4V3VUV0Q3eWRzWDNaRHhsQ09mM2FnMTE1WHVrcHhVOGJUdVFQbEHSAbMBQVVfeXFMT3ZhOWl5SkJvS1NpY3VlWXpySmQ0LTNGbXQ4YTk3SFZkd0NDbWR0djB5cTcybG1lZ3R6VTYxS01vck8xNlV6U0RTZmFJcnNqQjY3TnBVR2NUY0c3QXBmclpSQzJuM3NkalFTa0haRUZWT2t0SU1CMTRjTDBYM3d0dktWQW4ycENSQzVZRUVoLUgyWmlDT2x0N3pmbTVqOTM2czNDQ1Z3RkhleDlQb1QwZkJpSGs?oc=5
+
+5. Ceramic Materials — lithoz.com
+   https://www.lithoz.com/en/materials/materialoverview/
+
+6. At formnext Lithoz Launches the CeraFab S65 Performance Pack for Doubled Light Intensity and a 60% Resolution Boost - Lithoz — lithoz.com
+   https://www.lithoz.com/en/at-formnext-lithoz-launches-the-cerafab-s65-performance-pack-for-doubled-light-intensity-and-a-60-resolution-boost/
+
+7. How LCM enabled a monolithic ceramic gyroid that delivers five times the power-to-weight ratio of conventional solid oxide fuel cells - 3d adept — Google News: history and founders
+   https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT3N2RUpPUGlOQ0h3NnR0M2o2dW1uZ3Q2M0hNZjVDYndhTFZ4bFhJRGhjTWlHYWp1T0FaNHN0WUtsOGtqNlFUWElIZnktajdFMWRwUUJzZDlVMU5UWG55ZEZwQmRZenpHVms5TVVPVkpiVkFlUHJnUFNtRVFsZGlNMEMxU25NYXpzaEJaWkpJd3JJeFhpRTR5anlWcXhNdG5YX01NbVNGRHgweE5zSlgyTDhtSFRXS0Z5ZzBvaGhsX3ZiclZlZzVtNldBRXItZ2lyZzd1ZW1HZFhiUU9YV05aY3h3OHhNVG1ZMlE?oc=5
+
+8. DTU uses Lithoz ceramic 3D printing to build gyroid fuel cells - 3D Printing Industry — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHBTb1NoRmpQSDhUX1kxWDRFdUZ1SWVaOWZnQ2RoZFpNY1NEeVVrR2ZsYlZNbDNRNEY5b09IVUNNd1RVSzFYX29LTm1zNkIwYnkzVVVESW01OVpWR1Rnd0wtT3BvdjMzYnZFdXNmZUp5YjQxektSZWQtSFJOTjgzX2pBWTBqc1dlNzFNT2lHbUs4aGp3UVBtXzIxcUlBYk44alRUOVN0WHdDdw?oc=5
+
+9. LCM plus a proprietary materials library is the moat — news.google.com
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVl1eHZGQUs3bzlSdlB6a2JxeDRjcVd0NFVsbDNBVVVFYkV0M1JWa2JYM1lKQkFFaEN2UXVneTVWUXlQdUxJMWVkSl84dDFJTzFNc24yQnlpa2ZYRmE4d19vTEtBY2MyNFRzNnNjeG5GeXlYZi1yNXpzUVdCeWtMTnpXTER2MG9MS0HSAY8BQVVfeXFMTkVmVG5Pd0U4UVVDWDRPOG1KU0x1MXRodThrSVJvcHIxUWFSNFEzNGEzcHBNcE5lUGRWZzYyZlE5UFBJX0EwMjIwVGZPNnI3U0lUU1RKSE1aY2h3Umo5cVdIcFdCTzlvYVNwRTlIM2p4YTktdFBIb3pGVU85QnhYbU03MEdjU0lDMlhzZ01uZmc?oc=5
+
+10. Lithoz Launches 3D Printable Quartz Glass - 3DPrint.com — Google News: strategy and future
+   https://news.google.com/rss/articles/CBMieEFVX3lxTE14QWx0ZnpLV2h3MS03RXlWQTFNUk5uemt4WWF2MVQ1NTlhWThsX3N1NXRHLXRzWHliMzZPQjlUeWE2QTFjUHZ2RkpTcnN3TnNWRkRUZHQxZ3EzOXRELWk1blIxTGh5RkRyc3RhWlhDdW9QQktVMWlnQ9IBfkFVX3lxTFBLTmc1ZThTUDJ4cVVaMGJnblRmWE05emFiUFZ0c1VFQkJtZ3drTVdtaXF4ZlA1YWc5SjBZcW43NC00U3hRRjI0Rm9rU3pYYUc1OWVNUEdyZ3A2T1p3THNoSFk3N0FZb2dEMXk4TlVjUXNtYlBVNGtzcmI1MUh6UQ?oc=5
+
+11. Unlocking the Power of Sialon Ceramics in Additive Manufacturing - AZoM — Google News: company overview
+   https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hczRFWDE4ZURLcjhDTm1lcDEybG1tX2NOSFMtMHdpUkFmREdPNUFvcW56cXh3dGZWd0hvUGZGMGhYLUVFYWwzdHlWY21wcktLM1RzU1pxdldWXzltUnc?oc=5
+
+12. ONLINE WORKSHOP | Functionally Graded Ceramics:The Next Dimension of Multi-Material Ceramic 3D Printing - Lithoz — lithoz.com
+   https://www.lithoz.com/en/resources-lithoz/online-workshop-functionally-graded-ceramicsthe-next-dimension-of-multi-material-ceramic-3d-printing/
+
+13. Lithoz adds three materials for ceramic Additive Manufacturing - PIM International magazine — Google News: turning points
+   https://news.google.com/rss/articles/CBMingFBVV95cUxONVE1WUZKZVlPQlBickRNRy00VGU5WmF2dXc3Q3k4bElGRE1tUzJ3TVpYekZVbGYyd0NwQ3BHUzduV3B3bGJ1SDlPYUxyeU5NSVdEV0k3ZG1uN3lxRDF5R2R0aGI0LW42d0xfZm92SDhPWHF2TGg5aU1sbzNDajdRUE1QbGRJQS0yb1dvUEo0VkNZVjkzVXFTdC1seERFdw?oc=5
+
+14. Lithoz launching three materials at ceramitec 2026 - VoxelMatters — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWM0cExEakNYdmtXalFpX190OEN5TDJ5ZnlwajNDemYwb1F2WlQ4WndrcUN5NTUwdDA0NElvUU9tVmVaRVJpa2E3THZNVFJfTk9tN2hQOTRQeS03enFoM24xQ3JpUWlqckVyMUtGZjdGc0pVZDJfNTFTdFg1THNXbVdtbHJ5X1nSAYwBQVVfeXFMTV9KRG1xRjJwbEI3XzhraEU4bWR1NUVaYkpLRFhxT0c0Q1o3T0wxeUc4RVNuay1TbEhCRmRPN0VaQ3h6V1E4clpfSy1DVEF1Zlhna0lSRzloaGZ4Q1ZrcEdocEtEWHBMcVp2VFcyRzRidDd6Y3YxaGJxeUhoU01MMFRjY3htUXhCOGNraWg?oc=5
+
+15. Lithoz presents three ceramic 3D printing material updates - TCT Magazine — Google News: company overview
+   https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2tIblRkamFwYkEtVzdlNEN6NXczNXRPLVo2UkVteGtpcjNtUEdrNFR5aDRKZTd2V2JPLUNwT0EyZVRUVnhzVVIzdVlXNFd0NzdsR2h1cmN4dVAyQkNZa282UmNHYllocEs4SkwwWGtVNUx5ajdNcWJNV0ZPelE4bVUxTXVGZ29vd3NQSFhlRGc?oc=5
+
+16. Lithoz launches entry-level ceramic AM machine - PIM International magazine — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTdxZE9NNVB3UUFybW1tWXI0aDJ1aV9NSklUckJmX0RYelNUWm1WcFlvT1RUdGl5SDNVVW9zY3AtU3Awa0FwdkktdWlPdlhpemY2TWVCakR5NkhfbUdkUlhUekc4Q0ZtTGxrVGl0UUNDdGR6SjZZU3laeHY1RXd2d0d3NndDeEdf?oc=5
+
+17. Ceramic AM goes large with new Lithoz CeraFab System S320 - develop3d — Google News: history and founders
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxNOTd0Yk1hbEpIdGg4cEE1LXRvbXdBamhnNG5jaDFOcFVfYUhrQlktaEZuYm5KRjhSLWlmY0VyeXlMNG9mZUVoQkNYa2hrN1lBaGFXbzFMbG5xZDd4WW9wV2xFRVV6ZUFRaGhEcmpCZzFucUUxRm9WR2xTYXhNcW1pLTFuVUt4NG9xcVo5dXowemhlamljMGlj?oc=5
+
+18. Lithoz introduces CeraFab S65 Performance Pack with doubled light intensity at Formnext 2026 - 3D Printing Industry — Google News: company overview
+   https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnJabWFmMm9LTzFlZnpVWFV3SlBmTFlMai1XLXV2U0R5VVpRZzE2bHJrV3JlamZnbFdwWHFtSGREbV95SF9Wam1FXzkwRVo4TjMtRzVBR2d0aGp2V1d3T1FxMkpZdFo2YWo5ZV9DdnA3cEN2b21SZ053LTkyNUh6YUk3ODZlUjM2eVI0ZmlFci1adGdFRXppRmQ0VEpXb01pNHdDaEhUR29Xd0pySDFKLTdsZ3ZMbG1ST1BsdlJNNGtZa1BCbGI2aUdoNENGLUJJRmc?oc=5
+
+19. Lithoz to debut 'Performance Pack' for ceramic 3D printing - TCT Magazine — Google News: company overview
+   https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFpGOGNsT2RTYWRRQmVKNGZxeXZPUjZWZ1hWcDJTdDlxaVU0dkZYelFuYlVMa1pNT01QZm96eE1LZ196aXJDeXhPc3R6bVJvbDhUdVVNVjJpcTJaYnBGVjJjVWVSd2w1UXFyWWprclprNUJIaWEzVGxfOHJ0blJ6SldoS0gxUk1BYzhtMTF3?oc=5
+
+20. Lithoz upgrades serial ceramic AM with 4K projection system - VoxelMatters — Google News: company overview
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxQek53UkJHajRRRVJhVUNyVUpwNUFoNTFTR3plSXpyN2Jsb0xSWnZuUE9FU1JaRWo2MURFQkV5NFVyOHE3Sm5iTnNQZWdxbEJ5SFlJamxBTmVvMk5DZHBid3pQT2ExZnNxZW5hOEpaY3pjb2ZvNTFidGtIVm9JemxVZjhoUVpkYWFla0ZJRVpNUzg0QWPSAZgBQVVfeXFMTWE0cnpoZ19acVBsTkZrMnB4VDdjb1UzOW9nQ1JzSm5uR0dQbUh1X1ZJTmt3S2JEOXktbHoxS0pLeExiRTM4Z183OTMtY0JPTTdUSXlDNFR0eFJSenhreTBKWFB2N2RZbVNEdUJoMnpYLWNabjgyTDJWMnBWSnNmWG1xYThMcHdhV2NyYzRJNjRnaWdIMFdaZzM?oc=5
+
+21. KLS Martin Delivers Their 500th Lithoz LCM-Printed Bioceramic Implant by End of Q3 2026 Via Their Surgeon-Facing Order Platform IPS Gate® - AZoM — Google News: leadership
+   https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YSHNxeGJfWXVaOTFsSlphb25tVE5vQnpHSWRocWI4TkxoaEFEVzZGSV9wMDRPcEYwNWxiZkN4aTNrQnZjRlp0RG40ZmdTR2toOENyZUJB?oc=5
+
+22. KLS Martin Set to Deliver 500th Lithoz-Printed Bioceramic Implant by End of 3Q 2026 - 3D Printing Industry — Google News: history and founders
+   https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUVpNnpDbzAyNkVJRVdhbWczT1NwSHhidjFNLTNtbURlQ21URzJaZnBacXdHQ05ncUl5YVoza0FReFBfUERYN2Nib1NlVjdhWWUzYVNhcEpqRlpXcldRWjF3NHRPQnVMYnJ2US1lUTVyVkE4bVBKeHNCSGdGcWdhVnNsWGtfbnlGQUt5QUlfTWh4Sk9MV3VKTXgxWkxualdVV0dBU01mc0FiandiclVBeEk1UGttRGNEdTZpRFMzODlKRHJBeFE?oc=5
+
+23. How the collaboration between KLS Martin and Lithoz led to hundreds of patient-specific ceramic implants - VoxelMatters — Google News: history and founders
+   https://news.google.com/rss/articles/CBMizAFBVV95cUxQNFRjVDRvRzFfaDJheTBhQjVlbHJ1UHBjMXZlR1pqdHFzbHE2T0VBN2s0WWowWkNjenhaWjNZWGtlQ2dMWjBteVNKT2FwbXdLdVNLdHB6d21oYjU3ZWNYQ0lKYkpXMTdPWkRLWVNJODJIZllUQWd4b3dmakRWRWlWS25KMFVYY1JqRVBfcGpfQU5ZbVgtM0MzYUVqNXBLRDV3dE5ObDRpc21VODZIZ3FWM1JRMGdOT0xUd0JramFVSHZRVzA1SDZXdjdwZzjSAdIBQVVfeXFMT1FpQzZjWS1iNjQ0WGREZ0FEajBZMWw5UlVXbEVOcTlJbENQTVBZXzIwc3FxMEJyZGxGZElzaUVLd0dJbk1tNUQyeFRXUWVnVm9obVJsTVNEZnRFd1ZRVjVMdV8zamx2TGVGY1RLcHJzMldMZmNpQi16QThaZ3QxUWpsOUpUVDJpZjZaUWdqNHhDd1VaV2x4VXAydjlrai1DLWxMRExzaWpTQmhwUDFVQnQ4cTJ4Tzg1QzE2UFJFS3pwVTVkSDZhdEJDYWp2V1Y0MUl3?oc=5
+
+24. KLS Martin adds Lithoz LithaBone TCP implants to its IPS Gate ordering platform - VoxelMatters — Google News: company overview
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTNvM3hVdzBPa0lBT0I0M0J5WFNpVHhVWG43RzlwWlJEX2FBM1VBVHdwVkVkR2N1Z0Z2elBRcW51eHNTeEUzQ0UwVXIxN0EzckcxOEFtMGlna1dWZzdOcEJCeUpRNVItdlNkMjhnWGdNcXo5aVV3b1RZelBVZHVJMWl6d0VLNVZwVTEwWE8xbzZtc1I2TGJ3S1BFSkdZdnU0YjBLYkNrQTlQbC04cUHSAbMBQVVfeXFMTllJa0NKbXFEdEl0VU5VbzRySnBTeUkzbW5ERUlrV3c4Y04wMU9HbDNla3dqLXRZYTNsMnM5eFdHXzlWbnY2QkVtZmwyY3BVSktzRkFsOWR1MVZnREc0N2JCY3pyclZkTEVqdUZRVDFOSGlpVm40b2drcFA0M2VneFk3VGlneWpSUzVXS0RCX0RFdFI3aFZUNmN2a0lZN0laQzk3NEFNRjA1OENJUng5c0UtbzQ?oc=5
+
+25. Lithoz: About Us — lithoz.com
+   https://www.lithoz.com/en/all-about-us/mission/
+
+26. Boom Supersonic Orders Three Ceramic 3D Printers: Blade Cores Move In-House, Casting Yield Unproven - Tech Times — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3RhbThFZ3dPTVFLNngxRTN1WndJNFdELW5FWmd1U2lhQTZPbV8yOFVIZzRMSlZQSUpmZFFHWFA2VlV4dEtNb2xBM1JCb1NvRDdvRG9aa044V3NIeU9KVnZ6MDc0WnlBLUprZi1qbWRRalFxX29abmp2WEhUMGN3eVRRVTl1M0prRWpPVk5NVzdHQzFtc2hlQnNkaHhrcHQ3VEdHRy1sdlB6NW5DSENMN1Z6bmw1ZHpGNlVuTm9pbjNBZUpzVTRscFFDUll5cG1QZjgyUjdKdFRqWm44RFNTdEtZNA?oc=5
+
+27. Boom Supersonic Buys Three Lithoz CeraFab S65 Printers to 3D Print Ceramic Casting Cores With LCM Technology - — Google News: company overview
+   https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQnRyaXlBaHlwdXB0YW9PUWdOeG1hdnZMYmlLZDJtYVByX0xKZ1VqRDR1cDVfUHktajh3eEFCOXBKYk9xYnhtYS1PUTVXMHBIUGl6RnVqYjZ5MkRDT2Q3SlQzRkE1UG1YY3ItcGhUYkVpczBUS1RlMk5tM0V1WTM3UmhjNzdleS1xR0RuVTdCNGFkcmdrNm1fNDdpOURnV1ctcUIyd2ZoSFN4SzFiUjRMXzdSZlMtTnF1RURiVXlmek16VU02UHU5M3hoZFVqUVhLUUkw?oc=5
+
+28. Boom orders three Lithoz printers for turbine blade cores - 3D Printing Industry — Google News: company overview
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGpLM3Q2R0pkajhQbldUWERpOXJiRW1uWmZtdVl1RVNGdTBLaVh2c0RwU0Z2bjhsMm96eG1FQ09DVDFscnV1NldTTXVLSl9TYU5SdWNVOWU4MGFIZEc3cW16M245amMxalpHV0RsRlB3bUo4a2VWODJCbDkxYkFIbjA0TDM5c0d2T2tmZlU5NVNJalpYeXlJSTFnRExfbFItQnZV?oc=5
+
+29. Boom Supersonic invests in ceramic 3-D printing - AviTrader Aviation News — Google News: customers and market
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnZnUXZ3WFZXc2IyVXVWSDZ2UUc2eVg5c01CelR1R21ZRDBJNzhxeW9iNlJ6SDdZOWROWngzNTBUMDlwVnFjUWxFSWNlMERBb1J1blljWjZwVWo0OXA1M0VpR1RNSkxYOVY3SExlbkotRWc1ajJjVWJkLUNLUnZRZmQxc2dnbDJi?oc=5
+
+30. Boom Supersonic orders 3 Lithoz ceramic 3D printers - TCT Magazine — Google News: leadership
+   https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0tkc1p3ZUJ6bDFjdUNreTVHa3VPUHV5UXZHcnFOLTNqX2Y4WFVmelNoQnh1V0l3UWpDYzNNNHVsWG5uMFRQbWFUdW5hQlZYd1o4RGIxcVpHa19RZ29pOG9sampMcmN6UnlIZ2lxOWZLXzVGQU9iTDA5eGtMWEg4akZlTmhMMHc?oc=5
+
+31. Lithoz install CeraFab printers to build casting parts for Safran engines - Aerospace Manufacturing magazine — Google News: leadership
+   https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1hULV9EVE9zbjMwUFd1QnFmMm4yZjVRSlpkREpVNThQNFN4a2g5LTdZaC1DT2Niak1QeWZzb2g5c2JLOFlSUzREVDFWZ282LS1pa21sZmJjamFIT2pZN2s5Q3RwX2dEZm5pLTJWUGZBaXhZcGVIUGk3T0FMZVc2OVdOSTN1OWlWSF9HRk1vck80aEVfamgxWlh0U0NpSFU?oc=5
+
+32. Steinbach expands ceramic AM fleet with two new CeraFab S65 printers - VoxelMatters — Google News: turning points
+   https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdVY1ZzFNVEYyLTVXR0hZd3dsOVdHTlA1WUdPNk5CM3kxbU5MdzNnYnBqbVo2M3RpU3o1Wmp0dHhuYTF1SzRBLXRraGR5MVAtZjY4MEliX3JtM3lscXlSQTBTcUtPTHc3VHhxaDN0cGliVHM2QTczOHJjNnAzS3BFX2RJWGN0MkUtMnZN0gGQAUFVX3lxTE05Ymg3MlFwenpWRWxObFR3bExBSlRyM0dKYUZ4N0pDZVNSVkFmQklfdUNtODFNWi1ic1k4Ty1VZjR1MVdlNWxQaUtaaUNibjVQZGV6M2xOekJuMzB3QllZTGRWNElCRlJhaUFVYkRfcHZsSWY1NGZsSExIUHRTRkFlN1dPUG84eFhxX25QT3REQg?oc=5
+
+33. Evove additively manufactures Separonics filter membranes with Lithoz's ceramic 3D printing technology - TCT Magazine — Google News: product releases and availability
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWF4bUxmM0JwYlVrUjBRQ2tBYWF5NXJRWTdvZlVHdDlzSXhQeDl2ZmtVLUZ2TWhzVFhIOU04UzRDTzUyVFRMZUtkSGozUjdRMU9SR1g2RkQzSVFYeU1hYy0zdmhmcVpYdzE4ZTlRY2pGS0xwTXFkeDlmcEhZZWdZTWxPUWxidm5PMTRJejl1VlprX3c?oc=5
+
+34. Newly acquired 3D printer boosts Penn State’s advanced ceramic research - The Pennsylvania State University — Google News: history and founders
+   https://news.google.com/rss/articles/CBMivgFBVV95cUxNUU0tLWpWSlBrRVhJQWtPZVMxdlJfRWMteDFuM1ZNZ09ZT2lhamRjUnM1cGRKRG9tTEgtN2dTZlhLaW4zSTRFVDg2ZEk1TUMtZDk4QXhRaVdCNjFjaDJHblB2TEVHbjZqcWpjRUlhVUtMckxQZGoxUGVqWGU3THZhamFEU0ZycWFObmJRMlFBZkVwV0N2TDlKNjBNVXpCMVpNODFVYkQ5SmRHV1MwdmZ1amxlMEFOS1lzanpwbkRn?oc=5
+
+35. About us: Research Partners & Projects — lithoz.com
+   https://www.lithoz.com/en/all-about-us/research-partners-projects/
+
+36. Webinar announcement: Creating Market Pull - Identifying Industry Requirements for Ceramic - Lithoz — lithoz.com
+   https://www.lithoz.com/en/webinar-announcement-creating-market-pull-identifying-industry-requirements-for-ceramic/
+
+37. ADAPT consortium welcomes new member Lithoz - Mines Newsroom — Google News: history and founders
+   https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHR4VUYtel83dkExeURTTjRlZ29oVkdjMU91QVNMc2Vxd3BLTzVCajk1STNqNzRwbERmT1dtQkg3cDlXempabUVOSFU1Vjk4RzNldHM0b2NFbXhLNkRubllrZEc2U1JCTVluQnNob196eWVoekFQSnZPUlZKS2VVYXduamU?oc=5
+
+38. A scalable ceramic 3D printing solution for serial production - Lithoz — lithoz.com
+   https://www.lithoz.com/en/a-scalable-ceramic-3d-printing-solution-for-serial-production/
+
+39. Reference Customers & awards | Lithoz: Ceramic 3D printing — lithoz.com
+   https://www.lithoz.com/en/all-about-us/reference-customers-awards/
+
+40. Top Ceramic 3D Printers for Technical Ceramics - All3DP — Google News: products and technology
+   https://news.google.com/rss/articles/CBMieEFVX3lxTE51eXB4YTlESzFnaDc2LXBORDFkOEhzS0ZuRVhCVDZKZkg4ZmM5aXJVVHczRWh5TEZvNHVUY1VuVnE3b095MzFvRThPTFZJSFA0TE5kbWsyRTlGNVJaZVJUZ1Z6dURrcHRNdXJRSmQzd1ZmOGlPMERjOQ?oc=5

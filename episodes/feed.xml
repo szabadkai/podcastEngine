@@ -14,8 +14,8 @@
     <language>en</language>
     <link>https://szabadkai.github.io/podcastEngine</link>
     <atom:link href="https://szabadkai.github.io/podcastEngine/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>podcast-engine</generator>
     <category>Science &amp; Technology</category>
     <itunes:author>Layer Lines Weekly</itunes:author>
@@ -38,6 +38,28 @@
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>1aa65aa4-6725-411a-8b5c-a109f9cf36b6</podcast:guid>
     <copyright>© 2026 Layer Lines Weekly</copyright>
+    <item>
+      <title>Lithoz: Betting Ceramic 3D Printing Can Run a Production Line</title>
+      <description>Alex and Jordan profile Lithoz, the ceramics-first additive company that sells CeraFab printers and Litha materials as a production process rather than a prototyping tool. They cover its research-rooted beginnings, the S65 platform and its new 4K Performance Pack, the KLS Martin implant channel, and Boom Supersonic&apos;s casting-core bet. They also flag what remains open: fired-part data, casting yield, and how little Lithoz discloses about its leadership and ownership.</description>
+      <itunes:title>Lithoz: Betting Ceramic 3D Printing Can Run a Production Line</itunes:title>
+      <itunes:summary>Alex and Jordan profile Lithoz, the ceramics-first additive company that sells CeraFab printers and Litha materials as a production process rather than a prototyping tool. They cover its research-rooted beginnings, the S65 platform and its new 4K Performance Pack, the KLS Martin implant channel, and Boom Supersonic&apos;s casting-core bet. They also flag what remains open: fired-part data, casting yield, and how little Lithoz discloses about its leadership and ownership.</itunes:summary>
+      <content:encoded><![CDATA[Alex and Jordan profile Lithoz, the ceramics-first additive company that sells CeraFab printers and Litha materials as a production process rather than a prototyping tool. They cover its research-rooted beginnings, the S65 platform and its new 4K Performance Pack, the KLS Martin implant channel, and Boom Supersonic's casting-core bet. They also flag what remains open: fired-part data, casting yield, and how little Lithoz discloses about its leadership and ownership.]]></content:encoded>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-12-11/episode.mp3" length="22298165" type="audio/mpeg"/>
+      <media:content url="https://github.com/szabadkai/podcastEngine/releases/download/episode-2026-12-11/episode.mp3" fileSize="22298165" type="audio/mpeg" medium="audio" duration="1394"/>
+      <media:title>Lithoz: Betting Ceramic 3D Printing Can Run a Production Line</media:title>
+      <media:description>Alex and Jordan profile Lithoz, the ceramics-first additive company that sells CeraFab printers and Litha materials as a production process rather than a prototyping tool. They cover its research-rooted beginnings, the S65 platform and its new 4K Performance Pack, the KLS Martin implant channel, and Boom Supersonic&apos;s casting-core bet. They also flag what remains open: fired-part data, casting yield, and how little Lithoz discloses about its leadership and ownership.</media:description>
+      <media:thumbnail url="https://szabadkai.github.io/podcastEngine/artwork.png"/>
+      <guid isPermaLink="false">layer-lines-weekly-2026-12-11</guid>
+      <itunes:duration>1394</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://szabadkai.github.io/podcastEngine/artwork.png"/>
+      <yt:category id="28">Science &amp; Technology</yt:category>
+      <yt:madeForKids>false</yt:madeForKids>
+      <podcast:transcript url="https://szabadkai.github.io/podcastEngine/transcripts/2026-12-11.txt" type="text/plain"/>
+    </item>
     <item>
       <title>AMT Goes Dark: Who Keeps Your Machine Running Now?</title>
       <description>Post-processing firm AMT has entered administration, and DyeMansion has picked up its green vapour-smoothing tech. Alex and Jordan dig into what that means for shops with machines on the floor and no clear support. Plus: Markforged brings copper to the FX10, a big SLA order for casting patterns, why a $250M contract ceiling isn&apos;t $250M, and a $3,500 desktop metal Kickstarter that has to answer the furnace question.</description>
